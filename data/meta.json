@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "at": "2026-11-28T22:28:14.829Z",
+      "atBeijing": "2026-11-29 06:28:14",
+      "status": "ok",
+      "ok": 4,
+      "noNumber": 9,
+      "failed": 0,
+      "changes": []
+    },
+    {
       "at": "2026-11-27T23:59:39.314Z",
       "atBeijing": "2026-11-28 07:59:39",
       "status": "ok",
@@ -782,20 +791,11 @@
       "noNumber": 7,
       "failed": 0,
       "changes": []
-    },
-    {
-      "at": "2026-09-29T20:41:36.559Z",
-      "atBeijing": "2026-09-30 04:41:36",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": []
     }
   ],
-  "lastSyncAt": "2026-11-27T23:59:39.314Z",
-  "lastSyncAtBeijing": "2026-11-28 08:01:31",
-  "lastSuccessAt": "2026-11-27T23:59:39.314Z",
+  "lastSyncAt": "2026-11-28T22:28:14.829Z",
+  "lastSyncAtBeijing": "2026-11-29 06:31:27",
+  "lastSuccessAt": "2026-11-28T22:28:14.829Z",
   "status": "ok",
   "counts": {
     "ok": 4,
