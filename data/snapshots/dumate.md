@@ -1,11 +1,9 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-11-29T22:39:42.502Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-01T06:44:41.668Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
 
 Markdown Content:
-[](https://cloud.baidu.com/campaign/event/bigevent/index.html?track=f9c8bf124e57f10958a3d43b1d20c69edd4b207bd151da30)
-
 [](https://cloud.baidu.com/)
 
 *   [最新活动](https://cloud.baidu.com/campaign/PromotionActivity/index.html?track=navigationA)
@@ -51,7 +49,7 @@ Markdown Content:
 
 ### 活动
 
-*   #### [智聚11.11 年终钜惠狂欢 充值最送23588代金券](https://cloud.baidu.com/campaign/event/bigevent/index.html?track=f9c8bf124e57f10958a3d43b1d20c69edd4b207bd151da30?from=navbar)
+*   #### [新用户特惠专场 云服务器2核2G低至59元起](https://cloud.baidu.com/campaign/experience/index.html?track=7a93f4f0f151fa2b0bbb85efd79fbb73848656d239cc0bcd)
 
 ### 企业权益
 
@@ -65,7 +63,7 @@ Markdown Content:
 
 ### 精选活动
 
-*   #### [云服务器品类特惠 云服务器2核4G低至39元/年](https://cloud.baidu.com/campaign/renew/index.html?track=9f64acdb7da402559de4fc57c5621b88bd70f64f1ac6f9a8?from=navbar)
+*   #### [云服务器品类特惠 企业新客云服务器0元试用](https://cloud.baidu.com/campaign/renew/index.html?track=9f64acdb7da402559de4fc57c5621b88bd70f64f1ac6f9a8?from=navbar)
 *   #### [新客限时体验 企业数字员工低至9.9元](https://cloud.baidu.com/campaign/experience/index.html?track=7a93f4f0f151fa2b0bbb85efd79fbb73848656d239cc0bcd#company-xiling?from=navbar)
 *   #### [百度AI搜索限时活动 低至4.9元/千次调用](https://cloud.baidu.com/product/ai-search.html?from=navbar)
 *   #### [免费试用体验馆 注册并完成实名认证，立即体验热门产品](https://cloud.baidu.com/campaign/event/free/index.html?track=e84ebfbb98903592f04636037b86f1f81cf768003ccd85cb?from=navbar)
@@ -75,12 +73,12 @@ Markdown Content:
 *   #### [AI大模型普惠权益 ERNIE-5.5-Flash预览版4.9元抢先体验](https://cloud.baidu.com/product/ai_benefit.html?from=navbar)
 *   #### [AI开放能力专场 文字识别1元起，免费体验多种AI能力](https://cloud.baidu.com/product/ai_engine_benefit.html?from=navbar)
 *   #### [人工智能热销榜 新购1元，AI能力引擎量包低至75折](https://cloud.baidu.com/campaign/event/ai/index.html?track=f9c8bf124e57f10958a3d43b1d20c69e74cf51f159ab649a?from=narbar)
-*   #### [大模型增值服务上新 工信部教考中心大模型证书6折](https://cloud.baidu.com/campaign/event/qianfan/index.html?track=f9c8bf124e57f10958a3d43b1d20c69ec0996058a5194b52?from=navbar)
+*   #### [大模型增值服务上新 工信部教考中心大模型证书9折](https://cloud.baidu.com/campaign/event/qianfan/index.html?track=f9c8bf124e57f10958a3d43b1d20c69ec0996058a5194b52?from=navbar)
 
 ### [企业中心](https://cloud.baidu.com/benefit/enterprise.html?from=navbar)
 
 *   #### [企业专享权益 权益礼包至高可减6000元](https://cloud.baidu.com/campaign/event/enterprise/index.html?track=9579c39d8dccc16cd913551579854f61cc67163293a4953c?from=navbar)
-*   #### [百度搭子·企业版 首购7折，低至132元起](https://cloud.baidu.com/product/dumate.html?from=navbar)
+*   #### [百度搭子·企业版 专为企业设计的AI工作团队](https://cloud.baidu.com/product/dumate.html?from=navbar)
 *   #### [百度伐谋 企业专享5万资源点](https://cloud.baidu.com/product/famou.html?from=navbar)
 *   #### [OPC创业中心 AI赋能一人创业，专享扶持权益](https://opc.baidu.com/?from=navbar)
 
@@ -435,4 +433,7 @@ Markdown Content:
 
 ### 新闻动态
 
-*   #### [最新资讯 百度智能云业内最新动态](http
+*   #### [最新资讯 百度智能云业内最新动态](https://cloud.baidu.com/news/news)
+*   #### [公告通知 最新公告通知及时了解](https://cloud.baidu.com/news/notice)
+
+#### [热门AI能力 提供一站式、开箱即用的AI服务 查看详情](https://clo

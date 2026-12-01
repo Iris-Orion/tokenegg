@@ -1,4 +1,4 @@
-<!-- https://docs.coze.cn/coze_pro_credits fetched 2026-11-29T22:39:03.786Z -->
+<!-- https://docs.coze.cn/coze_pro_credits fetched 2026-12-01T06:43:59.363Z -->
 Title: 积分
 
 URL Source: https://docs.coze.cn/coze_pro_credits
