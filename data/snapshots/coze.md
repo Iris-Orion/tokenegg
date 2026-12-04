@@ -1,4 +1,4 @@
-<!-- https://docs.coze.cn/coze_pro_credits fetched 2026-12-03T18:03:00.889Z -->
+<!-- https://docs.coze.cn/coze_pro_credits fetched 2026-12-04T23:09:59.879Z -->
 Title: 积分
 
 URL Source: https://docs.coze.cn/coze_pro_credits
@@ -255,7 +255,7 @@ Was this document helpful?
 
 Helpful Not helpful
 
-[Previous 计费概述](https://docs.coze.cn/coze_pro_billing_overview)[Next 扣子企业版套餐调整补充公告](https://docs.coze.cn/enterprise-plan-adjustment-notice)
+[Previous 计费概述](https://docs.coze.cn/coze_pro_billing_overview)[Next 扣子品牌即将升级为 TRAE 轻量版](https://docs.coze.cn/coze-brand-upgrade-for-personal)
 
 [什么是积分](https://docs.coze.cn/coze_pro_credits#f39a4eda "什么是积分")
 
