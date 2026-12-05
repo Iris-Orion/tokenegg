@@ -1,4 +1,4 @@
-<!-- https://docs.cnb.cool/zh/pricing.html fetched 2026-12-04T23:11:14.008Z -->
+<!-- https://docs.cnb.cool/zh/pricing.html fetched 2026-12-05T22:42:52.624Z -->
 Title: 定价 | CNB 文档
 
 URL Source: https://docs.cnb.cool/zh/pricing.html
