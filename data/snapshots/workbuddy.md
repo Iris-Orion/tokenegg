@@ -1,9 +1,9 @@
-<!-- https://www.workbuddy.cn/pricing/ fetched 2026-12-05T22:42:01.849Z -->
+<!-- https://www.workbuddy.cn/pricing/ fetched 2026-12-06T22:45:59.086Z -->
 Title: WorkBuddy 定价 - AI Agent 办公新范式
 
 URL Source: https://www.workbuddy.cn/pricing/
 
-Published Time: Fri, 04 Dec 2026 07:12:08 GMT
+Published Time: Fri, 04 Dec 2026 07:16:13 GMT
 
 Markdown Content:
 [![Image 1: WorkBuddy](https://assets.workbuddy.cn/web/workbuddy/28e4c5b3ac7a200d0c40d1face82fc7798508469/assets/workbuddy-logo-WhgOvEF7.png)](https://www.workbuddy.cn/)
