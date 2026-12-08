@@ -1,4 +1,4 @@
-<!-- https://www.ant-ling.com/zh/ fetched 2026-12-06T22:46:47.233Z -->
+<!-- https://www.ant-ling.com/zh/ fetched 2026-12-08T04:59:20.525Z -->
 Title: 蚂蚁百灵大模型
 
 URL Source: https://www.ant-ling.com/zh/
@@ -32,6 +32,14 @@ Ling-3.2-flash 原生多模态文本模型，Open API 限时优惠中，快来�
 
 [立即体验](https://chat.ant-ling.com/chat)[查看文档](https://developer.ant-ling.com/zh-CN/docs)
 
+Ling-3.2-air 全新发布 · 新一代原生多模态模型
+
+# Ling-3.2-air 正式上线
+
+新一代原生多模态模型，编程、Agent、工作流与视觉推理能力全面提升
+
+[立即体验](https://chat.ant-ling.com/chat)[查看文档](https://developer.ant-ling.com/zh-CN/docs)
+
 ## 模型家族
 
 覆盖文本、多模态、代码等多种场景的高性能模型
@@ -40,6 +48,8 @@ Ling-3.2-flash 原生多模态文本模型，Open API 限时优惠中，快来�
 
 [![Image 4: Ling](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/lJEzRYW-12UAAAAAS_AAAAgADqLdAQFr/original) ### Ling 语言](https://developer.ant-ling.com/zh-CN/docs/models/ling/)
 通用型大语言模型产品线，MoE 架构，在保持旗舰级智能的同时显著提升推理效率与性价比
+
+Ling-3.2-air 原生多模态
 
 Ling-3.2-flash 原生多模态
 
@@ -54,7 +64,7 @@ Ming-3.0-tts-0.5B 语音
 
 Ming-3.0-asr-tiny 语音
 
-Ming-Image-0.1-Design 图像
+Ming-Image-0.2-Design 图像
 
 [模型详情![Image 7](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/Hh0ESbYMc-oAAAAAJWAAAAgADqLdAQFr/original)](https://developer.ant-ling.com/zh-CN/docs/models/ming/)
 
@@ -94,9 +104,9 @@ Ming-Image-0.1-Design 图像
 
 [全部动态![Image 13](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/Hh0ESbYMc-oAAAAAJWAAAAgADqLdAQFr/original)](https://developer.ant-ling.com/zh-CN/blogs)
 
-[![Image 14](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/g9KjSboDH9cAAAAAReAAAAgADqLdAQFr/original)![Image 15](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/EX_ERZzK-UQAAAAAQDAAAAgADqLdAQFr/original) Ling-3.2-flash：原生多模态文本模型全新上线 百灵大模型 2026-11-05](https://mp.weixin.qq.com/s/-eHoHAYQXgPP-EUpkgoCcA)[![Image 16](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/LWR_Qa3alugAAAAAQ8AAAAgADqLdAQFr/original)![Image 17](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/V5uzToIlYJ0AAAAAQCAAAAgADqLdAQFr/original) Ling-3.1-flash：面向真实世界任务的模型升级 百灵大模型 2026-09-30](https://mp.weixin.qq.com/s/-eHoHAYQXgPP-EUpkgoCcA)
+[![Image 14](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/g9KjSboDH9cAAAAAReAAAAgADqLdAQFr/original)![Image 15](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/EX_ERZzK-UQAAAAAQDAAAAgADqLdAQFr/original) Ling-3.2-air 开源发布，编程、智能体与多模态能力同步提升 百灵大模型 2026-11-24](https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g)[![Image 16](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/LWR_Qa3alugAAAAAQ8AAAAgADqLdAQFr/original)![Image 17](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/V5uzToIlYJ0AAAAAQCAAAAgADqLdAQFr/original) Ling-3.2-flash：原生多模态文本模型全新上线 百灵大模型 2026-11-05](https://mp.weixin.qq.com/s/-eHoHAYQXgPP-EUpkgoCcA)
 
-[![Image 18](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/InPUQ6CD0NkAAAAASBAAAAgADqLdAQFr/original)![Image 19](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/aGh1SIGFi4oAAAAAQCAAAAgADqLdAQFr/original) Ming-Image-0.1-Design 系列开源，走进真实设计工作流 百灵大模型 2026-09-23](https://mp.weixin.qq.com/s/VGdtxfM8kbHIQJw50VD_Sw)[![Image 20](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/X52mS4J56JMAAAAARoAAAAgADqLdAQFr/original) Ling-3.0-flash-VL 开源发布：让视觉能力服务真实任务 百灵大模型 2026-09-09](https://mp.weixin.qq.com/s/1MwD3tusIJiUNlR8awJOkw)
+[![Image 18](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/InPUQ6CD0NkAAAAASBAAAAgADqLdAQFr/original)![Image 19](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/aGh1SIGFi4oAAAAAQCAAAAgADqLdAQFr/original) Ling-3.1-flash：面向真实世界任务的模型升级 百灵大模型 2026-09-30](https://mp.weixin.qq.com/s/-eHoHAYQXgPP-EUpkgoCcA)[![Image 20](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/X52mS4J56JMAAAAARoAAAAgADqLdAQFr/original) Ming-Image-0.1-Design 系列开源，走进真实设计工作流 百灵大模型 2026-09-23](https://mp.weixin.qq.com/s/VGdtxfM8kbHIQJw50VD_Sw)
 
 [全部动态![Image 21](https://mdn.alipayobjects.com/huamei_yj1ans/afts/img/Hh0ESbYMc-oAAAAAJWAAAAgADqLdAQFr/original)](https://developer.ant-ling.com/zh-CN/blogs)
 

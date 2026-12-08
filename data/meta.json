@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "at": "2026-12-08T04:57:16.052Z",
+      "atBeijing": "2026-12-08 12:57:16",
+      "status": "ok",
+      "ok": 4,
+      "noNumber": 9,
+      "failed": 0,
+      "changes": []
+    },
+    {
       "at": "2026-12-06T22:44:46.877Z",
       "atBeijing": "2026-12-07 06:44:46",
       "status": "ok",
@@ -840,20 +849,11 @@
           "message": "Trae：官方页面额度说明有变化"
         }
       ]
-    },
-    {
-      "at": "2026-10-07T21:14:12.640Z",
-      "atBeijing": "2026-10-08 05:14:12",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": []
     }
   ],
-  "lastSyncAt": "2026-12-06T22:44:46.877Z",
-  "lastSyncAtBeijing": "2026-12-07 06:46:53",
-  "lastSuccessAt": "2026-12-06T22:44:46.877Z",
+  "lastSyncAt": "2026-12-08T04:57:16.052Z",
+  "lastSyncAtBeijing": "2026-12-08 12:59:27",
+  "lastSuccessAt": "2026-12-08T04:57:16.052Z",
   "status": "ok",
   "counts": {
     "ok": 4,
