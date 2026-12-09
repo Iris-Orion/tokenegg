@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "at": "2026-12-09T01:48:13.076Z",
+      "atBeijing": "2026-12-09 09:48:13",
+      "status": "ok",
+      "ok": 4,
+      "noNumber": 9,
+      "failed": 0,
+      "changes": []
+    },
+    {
       "at": "2026-12-08T04:57:16.052Z",
       "atBeijing": "2026-12-08 12:57:16",
       "status": "ok",
@@ -835,25 +844,11 @@
           "message": "蚂蚁百灵 Ling：官方页面额度说明有变化"
         }
       ]
-    },
-    {
-      "at": "2026-10-08T21:15:43.189Z",
-      "atBeijing": "2026-10-09 05:15:43",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": [
-        {
-          "kind": "snippet",
-          "message": "Trae：官方页面额度说明有变化"
-        }
-      ]
     }
   ],
-  "lastSyncAt": "2026-12-08T04:57:16.052Z",
-  "lastSyncAtBeijing": "2026-12-08 12:59:27",
-  "lastSuccessAt": "2026-12-08T04:57:16.052Z",
+  "lastSyncAt": "2026-12-09T01:48:13.076Z",
+  "lastSyncAtBeijing": "2026-12-09 09:50:09",
+  "lastSuccessAt": "2026-12-09T01:48:13.076Z",
   "status": "ok",
   "counts": {
     "ok": 4,
