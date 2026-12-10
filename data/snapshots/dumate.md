@@ -1,4 +1,4 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-09T01:49:19.292Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-10T06:14:37.163Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
@@ -49,7 +49,7 @@ Markdown Content:
 
 ### 活动
 
-*   #### [新用户特惠专场 云服务器2核2G低至59元起](https://cloud.baidu.com/campaign/experience/index.html?track=7a93f4f0f151fa2b0bbb85efd79fbb73848656d239cc0bcd)
+*   #### [年终献礼 AI启新阶 完成企业实名得1999元福利津贴](https://cloud.baidu.com/campaign/event/bigevent/index.html?track=f9c8bf124e57f10958a3d43b1d20c69edd4b207bd151da30)
 
 ### 企业权益
 
@@ -365,7 +365,6 @@ Markdown Content:
 *   #### [线上产品实操课程](https://cloud.baidu.com/partner/course-center/index.html?type=all&domain=%E7%99%BE%E5%BA%A6%E6%99%BA%E8%83%BD%E4%BA%91%E5%8D%83%E5%B8%86AI%E5%8A%A0%E9%80%9F%E5%99%A8&product=all)
 *   #### [线下培育](https://cloud.baidu.com/survey/accelerator.html)
 *   #### [人才认证](https://cloud.baidu.com/partner/authentication.html?type=%E7%99%BE%EF%BF%BD%)
-*   #### [学习中心](https://cloud.baidu.com/partner/study/center.html)
 *   #### [考试中心](https://abcxueyuan.baidu.com/#/personal_center)
 
 ### BaiduLinuxCloudOS生态适配
@@ -436,4 +435,6 @@ Markdown Content:
 *   #### [最新资讯 百度智能云业内最新动态](https://cloud.baidu.com/news/news)
 *   #### [公告通知 最新公告通知及时了解](https://cloud.baidu.com/news/notice)
 
-#### [热门AI能力 提供一站式、开箱即用的AI服务 查看详情](https://cloud.baidu.com/exp
+#### [热门AI能力 提供一站式、开箱即用的AI服务 查看详情](https://cloud.baidu.com/experience/experience-square)
+
+[文档中心](https://cloud.baidu.com

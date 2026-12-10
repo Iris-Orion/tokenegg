@@ -1,4 +1,4 @@
-<!-- https://docs.trae.cn/ide_plans-and-billing fetched 2026-12-09T01:48:30.643Z -->
+<!-- https://docs.trae.cn/ide_plans-and-billing fetched 2026-12-10T06:13:38.344Z -->
 Title: 套餐与计费
 
 URL Source: https://docs.trae.cn/ide_plans-and-billing
@@ -31,6 +31,8 @@ TRAE IDE 里最热门的 Skill 是哪些？
 [重磅升级：TraeCode 与 TraeWork 已融合为全新的 TRAE](https://docs.trae.cn/ide_traework-to-traecode-data-migration)
 
 [重要通知：TRAE 账号体系融合升级](https://docs.trae.cn/ide_important-notice-for-trae-account-upgrade-and-integration)
+
+[TRAE 主体变更公告](https://docs.trae.cn/ide_trae-entity-change-announcement)
 
 入门
 
