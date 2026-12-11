@@ -1,4 +1,4 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-10T06:14:37.163Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-11T08:02:56.957Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
@@ -111,12 +111,12 @@ Markdown Content:
 
 *   #### [ERNIE-5.5-Flash-Preview 全面优化了编程、智能体、知识工作、深度研究等方面能力](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-abe18d298d70)
 *   #### [ERNIE-Light-DT-1.0 依托文心独创 BSA 稀疏注意力，以反馈式历史压缩降低 KV 存储与计算成本，效果不变，长上下文更经济](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d6cbba06f442)
-*   #### [ERNIE-Wizshot-ME 文心一镜微表情大模型](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-ca2424e44df9)
+*   #### [ERNIE-Wizshot-ME-2.0 文心一镜微表情大模型](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-2d98e36a7cff)
 *   #### [Qianfan-OCR-Parser-Standard 面向企业办公与知识库场景的结构化文档解析服务：支持 PDF、Word、Excel、图片等 18 种主流格式](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-c70711ff91f2)
 
 ### 文心大模型
 
-*   #### [Qianfan-Parser-PaddleOCR-VL 基于 PaddleOCR-VL 1.6 多模态大模型的企业级文档解析服务：端到端识别印刷/手写文本、复杂表格、公式、统计图表与印章等全要素](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-452cbca4c8bb)
+*   #### [ERNIE-Wizshot-R1 支持基于文本及图片、音频、视频等多模态参考输入，生成 5–15 秒视听一体化720P视频内容](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-8058b1dfc2fb)
 *   #### [Unlimited-OCR-2 采用 SR-SWA 稀疏参考滑动窗口注意力，以恒定算力显存支撑无限长文档一站式解析，在长文档评测集上表现领先](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d8690d7269c2)
 *   #### [PP-StructureV3 高效文档解析模型，复杂结构和多栏布局文档处理优势显著](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d63da0202bf5)
 *   #### [端到端语音语言大模型 基于Cross-Attention跨模态语音大模型，体验超拟人对话](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-4itwenva8pww)
@@ -437,4 +437,6 @@ Markdown Content:
 
 #### [热门AI能力 提供一站式、开箱即用的AI服务 查看详情](https://cloud.baidu.com/experience/experience-square)
 
-[文档中心](https://cloud.baidu.com
+[文档中心](https://cloud.baidu.com/doc/index.html)
+
+[Token Plan个

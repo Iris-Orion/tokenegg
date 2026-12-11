@@ -1,4 +1,4 @@
-<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-10T06:13:30.273Z -->
+<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-11T08:01:41.071Z -->
 Title: 个人版权益
 
 URL Source: https://help.aliyun.com/zh/qwenwork/qw-personal-benefits
@@ -71,6 +71,7 @@ AI应用
 *   [千问办公](https://help.aliyun.com/zh/qwenwork/)
 *   [睿译宝](https://help.aliyun.com/zh/rtb/)
 *   [睿呼宝](https://help.aliyun.com/zh/product/3052156.html)
+*   [QwenNote](https://help.aliyun.com/zh/product/3059215.html)
 *   [千问 AI 套件](https://help.aliyun.com/zh/product/3176037.html)
 
 行业智能
@@ -313,6 +314,7 @@ NoSQL 数据库
 
 AI 原生数据库
 *   [AI 原生数据库服务](https://help.aliyun.com/zh/product/3033504.html)
+*   [物理 AI 数据智能体](https://help.aliyun.com/zh/physdata-agent/)
 
 从这里开始
 
@@ -530,8 +532,4 @@ Serverless
 
 [阿里云电子政务云](https://help.aliyun.com/zh/govcloud/)
 
-[MindSphere on Alibaba Cloud](https://help.aliyun.com/zh/mdsp/)
-
-[SAP 解决方案](https://help.aliyun.com/zh/sap-solution/)
-
-[金融云](https://help.aliyun.com/z
+[MindSphere on Alibaba C

@@ -1,4 +1,4 @@
-<!-- https://office.xiaohuanxiong.com/pricing fetched 2026-12-10T06:13:47.905Z -->
+<!-- https://office.xiaohuanxiong.com/pricing fetched 2026-12-11T08:02:05.313Z -->
 Title: Sign in | Raccoon Work
 
 URL Source: https://office.xiaohuanxiong.com/pricing
@@ -18,17 +18,19 @@ Welcome to Raccoon Work!
 ![Image 8](https://sta-volc.xiaohuanxiong.com/raccoon-website/prod/mime-v1/identity/brand-sparkle.svg)![Image 9](https://sta-volc.xiaohuanxiong.com/raccoon-website/prod/mime-v1/identity/brand-sparkle.svg)![Image 10](https://sta-volc.xiaohuanxiong.com/raccoon-website/prod/mime-v1/identity/brand-sparkle.svg)
 # Sign in
 
-Phone sign-in WeChat QR
+WeChat QR Phone sign-in
+
+Please read and agree to the Terms of Service and Privacy Policy.
+
+Agree and continue
 
 Phone number 
 
 +86
 
-Verification code 
+Password 
 
-Send code
-
-Sign in Use a password →
+Sign in Use a text message →
 
 A new phone number creates an account. By checking this box, you confirm you have read and accept the [Terms of Service](https://doc.xiaohuanxiong.com/zh-hans/info/legal/terms.html)and[Privacy Policy](https://doc.xiaohuanxiong.com/zh-hans/info/legal/privacy.html)[SenseTime RaccoonWork Additional Terms of Service](https://xiaohuanxiong.com/agreement/view?product_code=work&lang=en)
 

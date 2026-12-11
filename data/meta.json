@@ -1,6 +1,24 @@
 {
   "history": [
     {
+      "at": "2026-12-11T08:01:28.677Z",
+      "atBeijing": "2026-12-11 16:01:28",
+      "status": "ok",
+      "ok": 3,
+      "noNumber": 10,
+      "failed": 0,
+      "changes": [
+        {
+          "kind": "snippet",
+          "message": "MiniMax Code：官方页面额度说明有变化"
+        },
+        {
+          "kind": "quota",
+          "message": "MiniMax Code：官方页面不再写明数字，沿用上次的 400 积分 / 天"
+        }
+      ]
+    },
+    {
       "at": "2026-12-10T06:13:22.805Z",
       "atBeijing": "2026-12-10 14:13:22",
       "status": "ok",
@@ -821,29 +839,15 @@
       "noNumber": 7,
       "failed": 0,
       "changes": []
-    },
-    {
-      "at": "2026-10-10T20:01:01.881Z",
-      "atBeijing": "2026-10-11 04:01:01",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": [
-        {
-          "kind": "recovered",
-          "message": "WorkBuddy：官方页面恢复可访问"
-        }
-      ]
     }
   ],
-  "lastSyncAt": "2026-12-10T06:13:22.805Z",
-  "lastSyncAtBeijing": "2026-12-10 14:15:19",
-  "lastSuccessAt": "2026-12-10T06:13:22.805Z",
+  "lastSyncAt": "2026-12-11T08:01:28.677Z",
+  "lastSyncAtBeijing": "2026-12-11 16:03:45",
+  "lastSuccessAt": "2026-12-11T08:01:28.677Z",
   "status": "ok",
   "counts": {
-    "ok": 4,
-    "noNumber": 9,
+    "ok": 3,
+    "noNumber": 10,
     "failed": 0
   },
   "platformCount": 13,
