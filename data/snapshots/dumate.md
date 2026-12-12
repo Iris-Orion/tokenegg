@@ -1,4 +1,4 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-11T08:02:56.957Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-12T08:10:55.237Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
@@ -45,9 +45,9 @@ Markdown Content:
 
 [查看全部活动](https://cloud.baidu.com/campaign/PromotionActivity/index.html?track=navigationB)
 
-## 营销位1
+## 精选福利
 
-### 活动
+### 限时优惠
 
 *   #### [年终献礼 AI启新阶 完成企业实名得1999元福利津贴](https://cloud.baidu.com/campaign/event/bigevent/index.html?track=f9c8bf124e57f10958a3d43b1d20c69edd4b207bd151da30)
 
@@ -55,7 +55,7 @@ Markdown Content:
 
 *   #### [企业中心 企业专属产品与权益一站式获取](https://cloud.baidu.com/benefit/enterprise.html?from=navbar)
 
-### ai体验
+### AI体验
 
 *   #### [AI体验中心 热门AI应用，免费抢先体验](https://cloud.baidu.com/experience/experience-square?from=navbar)
 
@@ -439,4 +439,4 @@ Markdown Content:
 
 [文档中心](https://cloud.baidu.com/doc/index.html)
 
-[Token Plan个
+[Token Pla

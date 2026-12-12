@@ -1,4 +1,4 @@
-<!-- https://docs.coze.cn/coze_pro_credits fetched 2026-12-11T08:02:13.756Z -->
+<!-- https://docs.coze.cn/coze_pro_credits fetched 2026-12-12T08:10:20.197Z -->
 Title: 积分
 
 URL Source: https://docs.coze.cn/coze_pro_credits
@@ -6,7 +6,7 @@ URL Source: https://docs.coze.cn/coze_pro_credits
 Markdown Content:
 [![Image 1: TRAE 轻量版](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/0b65e655c77e4c2096530cbb7f65c350~tplv-goo7wpa0wc-topic.webp) TRAE 轻量版](https://lite.trae.cn/)
 
-[TRAE 轻量版](https://docs.coze.cn/what_is_coze)[TRAE 编程轻量版](https://docs.coze.cn/guides_welcome)[教程](https://docs.coze.cn/ppt-plugin)[定价](https://docs.coze.cn/coze_pro_billing_overview)[资源](https://docs.coze.cn/coze_pro_credits)
+[TRAE 编程轻量版](https://docs.coze.cn/guides_welcome)[教程](https://docs.coze.cn/ppt-plugin)[定价](https://docs.coze.cn/coze_pro_billing_overview)[资源](https://docs.coze.cn/coze_pro_credits)
 
 AI 助手
 
