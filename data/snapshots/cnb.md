@@ -1,4 +1,4 @@
-<!-- https://docs.cnb.cool/zh/pricing.html fetched 2026-12-14T06:23:15.157Z -->
+<!-- https://docs.cnb.cool/zh/pricing.html fetched 2026-12-15T12:37:46.980Z -->
 Title: 定价 | CNB 文档
 
 URL Source: https://docs.cnb.cool/zh/pricing.html
@@ -137,7 +137,7 @@ Main Navigation
 *   **自主管控资源**：服务部署在企业自有腾讯云账号下，支持配置安全组管控服务访问策略，企业自主管理资源。
 *   **统一身份认证**：通过 OAuth 2.0 对接企业现有账号体系，无需员工额外注册 CNB 账号。
 
-企业版需订阅 License 获取使用授权：¥1,024/授权用户/年（或 ¥100/授权用户/月），100 个授权用户起售。
+企业版需订阅 License 获取使用授权：¥1,024/授权用户/年（或 ¥100/授权用户/月），50 个授权用户起售。
 
 ## [计费模式](https://docs.cnb.cool/zh/pricing.html#ji-fei-mo-shi)
 

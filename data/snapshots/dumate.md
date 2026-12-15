@@ -1,4 +1,4 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-14T06:22:13.018Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-15T12:36:48.620Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
@@ -123,8 +123,8 @@ Markdown Content:
 
 ### 文心大模型
 
-*   #### [大模型语音合成 音色具备更高的自然度、丰富的情感表达等特点](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-1zmikx0rwt9f)
-*   #### [大模型声音复刻 录制5秒音频，即可极速复刻音色](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-tcskiiqncm41)
+*   #### [语音合成大模型 音色具备更高的自然度、丰富的情感表达等特点](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-1zmikx0rwt9f)
+*   #### [声音复刻大模型 录制5秒音频，即可极速复刻音色](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-tcskiiqncm41)
 *   #### [智能语音质检 可将坐席人员的通话内容转写为文字，并进行AI自动化质检](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-1a4b4be07f3a)
 *   #### [实时语音识别 将中英文、方言的音频流实时识别为文字，并返回每句话的开始和结束时间](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-ac1e5f44a086)
 
@@ -216,7 +216,7 @@ Markdown Content:
 ### AI赋能 全栈AI能力赋能应用开发
 
 *   #### [端到端语音语言大模型 基于跨模态大模型，体验超拟人对话](https://cloud.baidu.com/product/SPEECH/chatbot.html)
-*   #### [大模型语音合成 大模型升级语音合成，音色更自然](https://cloud.baidu.com/product/SPEECH/tts.html)
+*   #### [语音合成大模型 大模型升级语音合成，音色更自然](https://cloud.baidu.com/product/SPEECH/tts.html)
 *   #### [大模型文档解析 18 种格式解析，结构化输出文档关键信息](https://cloud.baidu.com/product/OCR/doc_parser.html)
 *   #### [看图识万物（联网图像问答） 视觉+多模态大模型，万物精准识别](https://cloud.baidu.com/product/imagerecognition/object_recognition)
 *   #### [智能文档分析平台 文心大模型驱动，一站式文档处理](https://cloud.baidu.com/product/textmind.html)
@@ -230,7 +230,7 @@ Markdown Content:
 *   #### [百度胜算·数据智能平台 基于业务本体驱动的企业数据智能平台](https://cloud.baidu.com/product/databuilder)
 *   #### [百度伐谋公有云 全球领先的可商用自我演化超级智能体](https://cloud.baidu.com/product/famou.html)
 *   #### [词元所 海量模型，可信供应](https://cloud.baidu.com/product-s/token_exchange.html)
-*   #### [百度一见视觉智能体平台 云边协同、自主进化的视觉智能体平台](https://cloud.baidu.com/product-s/yijian_home)
+*   #### [百度一见视觉智能体平台 云边协同、自主进化的视觉智能体平台](https://baiduyijian.com/product-s/yijian_home)
 *   #### [GEO 检测 监测你的品牌是否被 AI 看见和推荐](https://cloud.baidu.com/experience/geo-check)
 
 [全部解决方案](https://cloud.baidu.com/solution/solution_home/overview)
