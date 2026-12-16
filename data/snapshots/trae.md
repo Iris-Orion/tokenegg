@@ -1,4 +1,4 @@
-<!-- https://docs.trae.cn/ide_plans-and-billing fetched 2026-12-16T07:41:02.759Z -->
+<!-- https://docs.trae.cn/ide_plans-and-billing fetched 2026-12-16T23:00:18.285Z -->
 Title: 套餐与计费
 
 URL Source: https://docs.trae.cn/ide_plans-and-billing
@@ -28,11 +28,11 @@ TRAE IDE 里最热门的 Skill 是哪些？
 
 [TRAE 概览](https://docs.trae.cn/ide_trae-overview)
 
-[重磅升级：TraeCode 与 TraeWork 已融合为全新的 TRAE](https://docs.trae.cn/ide_traework-to-traecode-data-migration)
-
 [重要通知：TRAE 账号体系融合升级](https://docs.trae.cn/ide_important-notice-for-trae-account-upgrade-and-integration)
 
 [TRAE 主体变更公告](https://docs.trae.cn/ide_trae-entity-change-announcement)
+
+[重磅升级：TraeCode 与 TraeWork 已融合为全新的 TRAE](https://docs.trae.cn/ide_traework-to-traecode-data-migration)
 
 入门
 
@@ -190,9 +190,11 @@ TRAE 提供多档付费会员套餐。各档套餐的价格和权益如下，你
 
 ### 如何签到领积分？
 
-在 TRAE，点击你的头像，然后点击菜单中的 **签到** 按钮，即可完成签到，获得积分。
+在 TRAE 客户端中，点击你的头像，然后点击菜单中的 **每日签到** 按钮，即可完成签到，获得积分。
 
-![Image 2: Image](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/d56edf4c693743f481fc8174a4841f83~tplv-goo7wpa0wc-topic.webp)
+![Image 2: Image](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/031effdbfad04b2c807da12ef1b7f909~tplv-goo7wpa0wc-topic.webp)
+
+![Image 3: Image](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/98544bac0e9546119cc2918acbd5f38d~tplv-goo7wpa0wc-topic.webp)
 
 文档对您有帮助吗?
 
@@ -234,5 +236,5 @@ X
 
 100%
 
-![Image 3](https://docs.trae.cn/ide_plans-and-billing)
+![Image 4](https://docs.trae.cn/ide_plans-and-billing)
 
