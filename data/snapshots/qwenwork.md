@@ -1,11 +1,11 @@
-<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-15T12:35:25.184Z -->
+<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-16T07:40:55.278Z -->
 Title: 个人版权益
 
 URL Source: https://help.aliyun.com/zh/qwenwork/qw-personal-benefits
 
 Final URL: https://help.aliyun.com/zh/qwenwork/personal-benefits
 
-Published Time: Mon, 07 Dec 2026 13:06:39 GMT
+Published Time: Wed, 16 Dec 2026 02:06:34 GMT
 
 Markdown Content:
 [](https://www.aliyun.com/)
@@ -314,6 +314,7 @@ NoSQL 数据库
 AI 原生数据库
 *   [AI 原生数据库服务](https://help.aliyun.com/zh/product/3033504.html)
 *   [物理 AI 数据智能体](https://help.aliyun.com/zh/physdata-agent/)
+*   [智能体数据库](https://help.aliyun.com/zh/apsaralakebase/)
 
 从这里开始
 
@@ -531,6 +532,4 @@ Serverless
 
 [阿里云电子政务云](https://help.aliyun.com/zh/govcloud/)
 
-[MindSphere on Alibaba Cloud](https://help.aliyun.com/zh/mdsp/)
-
-[SAP 解决方案](https://help
+[MindSphere on Alibaba Cloud](h
