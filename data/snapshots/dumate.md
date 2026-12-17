@@ -1,7 +1,9 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-16T23:01:11.955Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-17T20:31:51.639Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
+
+Final URL: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l?tab=guide
 
 Markdown Content:
 [](https://cloud.baidu.com/)
@@ -40,8 +42,8 @@ Markdown Content:
 *   [备案](https://cloud.baidu.com/beian/index.html)
 *   [控制台](https://console.bce.baidu.com/)
 
-*   [登录](https://login.bce.baidu.com/?redirect=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l&cloudUrl=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l)
-*   [免费注册](https://login.bce.baidu.com/?redirect=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l&cloudUrl=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l)
+*   [登录](https://login.bce.baidu.com/?redirect=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l%3Ftab%3Dguide&cloudUrl=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l%3Ftab%3Dguide)
+*   [免费注册](https://login.bce.baidu.com/?redirect=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l%3Ftab%3Dguide&cloudUrl=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l%3Ftab%3Dguide)
 
 [查看全部活动](https://cloud.baidu.com/campaign/PromotionActivity/index.html?track=navigationB)
 
@@ -435,8 +437,4 @@ Markdown Content:
 *   #### [最新资讯 百度智能云业内最新动态](https://cloud.baidu.com/news/news)
 *   #### [公告通知 最新公告通知及时了解](https://cloud.baidu.com/news/notice)
 
-#### [热门AI能力 提供一站式、开箱即用的AI服务 查看详情](https://cloud.baidu.com/experience/experience-square)
-
-[文档中心](https://cloud.baidu.com/doc/index.html)
-
-[Token Pla
+#### [热门AI能力 提供一站式、开箱即用

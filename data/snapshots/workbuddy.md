@@ -1,12 +1,12 @@
-<!-- https://www.workbuddy.cn/pricing/ fetched 2026-12-16T23:00:59.159Z -->
+<!-- https://www.workbuddy.cn/pricing/ fetched 2026-12-17T20:31:37.052Z -->
 Title: WorkBuddy 定价 - AI Agent 办公新范式
 
 URL Source: https://www.workbuddy.cn/pricing/
 
-Published Time: Wed, 16 Dec 2026 12:34:08 GMT
+Published Time: Thu, 17 Dec 2026 14:22:12 GMT
 
 Markdown Content:
-[![Image 1: WorkBuddy](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-logo-WhgOvEF7.png)](https://www.workbuddy.cn/)
+[![Image 1: WorkBuddy](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-logo-WhgOvEF7.png)](https://www.workbuddy.cn/)
 *   [首 页](https://www.workbuddy.cn/)
 *   [B u d d y O n e](https://www.workbuddy.cn/buddyone/)
 *   [定 价](https://www.workbuddy.cn/pricing/)
@@ -23,7 +23,7 @@ Markdown Content:
 
 登录
 
-![Image 2: WorkBuddy](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-logo-WhgOvEF7.png)
+![Image 2: WorkBuddy](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-logo-WhgOvEF7.png)
 
 ×
 
@@ -72,14 +72,15 @@ Markdown Content:
 
 免费试用
 
-*   ![Image 3](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月 500 积分
-*   ![Image 4](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-model-Ce1HZNzA.svg)Auto模型调度（限免全模型）
-*   ![Image 5](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-completion-dhdnPiHG.svg)5000次代码实时补全（限免无限次）
-*   ![Image 6](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-task-BL3GoIBU.svg)3个自动任务（限免99个）
-*   ![Image 7](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-project-D9_bKXDF.svg)创建5个项目
-*   ![Image 8](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-collab-B7LKvhXL.svg)每项目3人协作（限免5人）
-*   ![Image 9](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)5GB资料库容量
-*   ![Image 10](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)可开启10个云服务应用
+*   ![Image 3](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月 500 积分
+*   ![Image 4](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-model-Ce1HZNzA.svg)Auto模型调度（限免全模型）
+*   ![Image 5](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-completion-dhdnPiHG.svg)5000次代码实时补全（限免无限次）
+*   ![Image 6](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-task-BL3GoIBU.svg)3个自动任务（限免99个）
+*   ![Image 7](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-project-D9_bKXDF.svg)创建5个项目
+*   ![Image 8](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-collab-B7LKvhXL.svg)每项目3人协作（限免5人）
+*   ![Image 9](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)5GB资料库容量
+*   ![Image 10](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)可开启10个云服务应用
+*   ![Image 11](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月云服务共用15,000资源点
 
 部分功能限免生效中
 
@@ -93,15 +94,16 @@ Markdown Content:
 
 立即购买
 
-*   ![Image 11](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月基础2,000积分
-*   ![Image 12](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-gift-DQ5qhd1p.svg)每月赠送2,000积分
-*   ![Image 13](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-model-Ce1HZNzA.svg)全部模型可选
-*   ![Image 14](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-completion-dhdnPiHG.svg)无限次代码实时补全
-*   ![Image 15](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-task-BL3GoIBU.svg)15个自动任务（限免99个）
-*   ![Image 16](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-project-D9_bKXDF.svg)创建10个项目
-*   ![Image 17](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-collab-B7LKvhXL.svg)每项目5人协作
-*   ![Image 18](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)10GB资料库容量
-*   ![Image 19](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)可开启30个云服务应用
+*   ![Image 12](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月基础2,000积分
+*   ![Image 13](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-gift-DQ5qhd1p.svg)每月赠送2,000积分
+*   ![Image 14](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-model-Ce1HZNzA.svg)全部模型可选
+*   ![Image 15](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-completion-dhdnPiHG.svg)无限次代码实时补全
+*   ![Image 16](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-task-BL3GoIBU.svg)15个自动任务（限免99个）
+*   ![Image 17](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-project-D9_bKXDF.svg)创建10个项目
+*   ![Image 18](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-collab-B7LKvhXL.svg)每项目5人协作
+*   ![Image 19](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)10GB资料库容量
+*   ![Image 20](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)可开启30个云服务应用
+*   ![Image 21](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月云服务共用75,000资源点
 
 部分功能限免生效中
 
@@ -115,15 +117,16 @@ Markdown Content:
 
 立即购买
 
-*   ![Image 20](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月基础4,000积分
-*   ![Image 21](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-gift-DQ5qhd1p.svg)每月赠送5,000积分
-*   ![Image 22](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-model-Ce1HZNzA.svg)全部模型可选
-*   ![Image 23](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-completion-dhdnPiHG.svg)无限次代码实时补全
-*   ![Image 24](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-task-BL3GoIBU.svg)30个自动任务（限免99个）
-*   ![Image 25](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-project-D9_bKXDF.svg)创建15个项目
-*   ![Image 26](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-collab-B7LKvhXL.svg)每项目8人协作
-*   ![Image 27](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)20GB资料库容量
-*   ![Image 28](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)可开启50个云服务应用
+*   ![Image 22](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月基础4,000积分
+*   ![Image 23](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-gift-DQ5qhd1p.svg)每月赠送5,000积分
+*   ![Image 24](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-model-Ce1HZNzA.svg)全部模型可选
+*   ![Image 25](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-completion-dhdnPiHG.svg)无限次代码实时补全
+*   ![Image 26](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-task-BL3GoIBU.svg)30个自动任务（限免99个）
+*   ![Image 27](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-project-D9_bKXDF.svg)创建15个项目
+*   ![Image 28](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-collab-B7LKvhXL.svg)每项目8人协作
+*   ![Image 29](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)20GB资料库容量
+*   ![Image 30](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)可开启50个云服务应用
+*   ![Image 31](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-pricing-feature-usage-Dl3A6XXA.svg)每月云服务共用150,000资源点
 
 部分功能限免生效中
 
@@ -137,7 +140,7 @@ Buddy One VIP
 
 立即购买
 
-*   ![Image 29](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/workbuddy-6cfREMoc.png)WorkBuddy 旗舰版
+*   ![Image 32](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/workbuddy-6cfREMoc.png)WorkBuddy 旗舰版
     *   每月基础 **20,000** 积分
     *   每月赠送 **30,000** 积分
     *   全部模型支持
@@ -146,13 +149,13 @@ Buddy One VIP
     *   创建 20 个项目
     *   每项目 10 人协作
     *   可开启 99 个云服务应用
-    *   单应用可用 150000 云服务资源点
+    *   每月云服务共用 450,000 资源点
 
-*   ![Image 30](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/storage-D0wEGKx1.png)1TB 存储容量
-*   ![Image 31](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/meeting-DwMBBD1U.png)腾讯会议专业版+AI Pro 1x 额度
-*   ![Image 32](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/docs-BYpdq73s.png)腾讯文档超级会员Plus
-*   ![Image 33](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/ima-llsHTodL.png)ima：共享积分和存储容量
-*   ![Image 34](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/drive-DvRU6NMS.png)腾讯网盘：共享积分和存储容量
+*   ![Image 33](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/storage-D0wEGKx1.png)1TB 存储容量
+*   ![Image 34](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/meeting-DwMBBD1U.png)腾讯会议专业版+AI Pro 1x 额度
+*   ![Image 35](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/docs-BYpdq73s.png)腾讯文档超级会员Plus
+*   ![Image 36](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/ima-llsHTodL.png)ima：共享积分和存储容量
+*   ![Image 37](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/drive-DvRU6NMS.png)腾讯网盘：共享积分和存储容量
 
 [了解更多](https://www.workbuddy.cn/buddyone/)
 
@@ -162,7 +165,7 @@ Buddy One VIP
 
 购买礼品卡 兑换礼品卡
 
-![Image 35](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/gift-card-horizontal-blank-BjRbnfkd.png)
+![Image 38](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/gift-card-horizontal-blank-BjRbnfkd.png)
 
 ## 哪个计划更适合你
 
@@ -179,7 +182,7 @@ Buddy One VIP
 | 单项目成员数上限 | 3 人 _限免 5 人_ | 5 人 | 8 人 | 10 人 | 10 人 |
 | 资料库容量 | 5 GB | 10 GB | 20 GB | 50 GB | 1 TB _多应用共享_ |
 | 可开启云服务应用数 | 10个 | 30个 | 50个 | 99个 | 99个 |
-| 单应用云服务资源点 | 5000 _限免10000_ | 25000 | 50000 | 150000 | 150000 |
+| 云服务赠送资源点 | 15,000 | 75,000 | 150,000 | 450,000 | 450,000 |
 | 跨文件理解能力 |  |  |  |  |  |
 | 注释生成代码 |  |  |  |  |  |
 | CLI 访问支持 | - |  |  |  |  |
@@ -228,7 +231,7 @@ WorkBuddy 个人版套餐支持哪些购买方式？
 
 可向 [workbuddy@tencent.com](mailto:workbuddy@tencent.com) 发送邮件咨询，我们将在 1-2 个工作日内回复。紧急问题可在对应产品内「帮助与反馈」提交，会优先处理。更多联系方式可前往 [联系我们](https://www.workbuddy.cn/docs/workbuddy/Contact) 查看。
 
-![Image 36: WorkBuddy](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-logo-D5N2VTHa.svg)
+![Image 39: WorkBuddy](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-logo-D5N2VTHa.svg)
 WorkBuddy 是全能 AI 工作台，一人指挥，全行业专家执行，从需求到交付一站搞定。
 
 ### 服务条款
@@ -253,5 +256,5 @@ WorkBuddy 是全能 AI 工作台，一人指挥，全行业专家执行，从需
 
 版权 © 2026 腾讯云计算（北京）有限责任公司 | 腾讯科技（深圳）有限公司 版权所有[粤公网安备44030002013835号](https://beian.mps.gov.cn/#/query/webSearch?code=44030002013835) | [粤B2-20090059](https://beian.miit.gov.cn/) | 联系电话：4009 100 100 深圳市南山区粤海街道麻岭社区科技中一路腾讯大厦35层
 
-![Image 37](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 38](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 39](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 40](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 41](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 42](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 43](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 44](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 45](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)![Image 46](https://assets.workbuddy.cn/web/workbuddy/a5eec6d8ca15995f148428674e5db99b104efb7f/assets/footer-wordmark-DVnlPuEc.svg)
+![Image 40](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 41](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 42](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 43](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 44](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 45](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 46](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 47](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 48](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)![Image 49](https://assets.workbuddy.cn/web/workbuddy/1ef47e109a5c2259c35d9a5de476f872b254f603/assets/footer-wordmark-DVnlPuEc.svg)
 
