@@ -1,4 +1,4 @@
-<!-- https://docs.trae.cn/ide_plans-and-billing fetched 2026-12-17T20:30:50.151Z -->
+<!-- https://docs.trae.cn/ide_plans-and-billing fetched 2026-12-18T20:28:46.423Z -->
 Title: 套餐与计费
 
 URL Source: https://docs.trae.cn/ide_plans-and-billing

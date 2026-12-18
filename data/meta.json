@@ -1,6 +1,15 @@
 {
   "history": [
     {
+      "at": "2026-12-18T20:27:55.910Z",
+      "atBeijing": "2026-12-19 04:27:55",
+      "status": "ok",
+      "ok": 3,
+      "noNumber": 10,
+      "failed": 0,
+      "changes": []
+    },
+    {
       "at": "2026-12-17T20:30:30.974Z",
       "atBeijing": "2026-12-18 04:30:30",
       "status": "ok",
@@ -836,20 +845,11 @@
           "message": "JoyCode：官方页面额度说明有变化"
         }
       ]
-    },
-    {
-      "at": "2026-10-18T18:34:53.775Z",
-      "atBeijing": "2026-10-19 02:34:53",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": []
     }
   ],
-  "lastSyncAt": "2026-12-17T20:30:30.974Z",
-  "lastSyncAtBeijing": "2026-12-18 04:33:09",
-  "lastSuccessAt": "2026-12-17T20:30:30.974Z",
+  "lastSyncAt": "2026-12-18T20:27:55.910Z",
+  "lastSyncAtBeijing": "2026-12-19 04:30:41",
+  "lastSuccessAt": "2026-12-18T20:27:55.910Z",
   "status": "ok",
   "counts": {
     "ok": 3,
