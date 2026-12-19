@@ -1,11 +1,9 @@
-<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-18T20:28:39.375Z -->
+<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-19T19:45:34.052Z -->
 Title: 个人版权益
 
 URL Source: https://help.aliyun.com/zh/qwenwork/qw-personal-benefits
 
 Final URL: https://help.aliyun.com/zh/qwenwork/personal-benefits
-
-Published Time: Thu, 17 Dec 2026 11:24:48 GMT
 
 Markdown Content:
 [](https://www.aliyun.com/)
@@ -532,4 +530,6 @@ Serverless
 
 [阿里云电子政务云](https://help.aliyun.com/zh/govcloud/)
 
-[MindSphere on Alibaba Cloud](h
+[MindSphere on Alibaba Cloud](https://help.aliyun.com/zh/mdsp/)
+
+[SAP 解决方案](ht

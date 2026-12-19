@@ -1,6 +1,20 @@
 {
   "history": [
     {
+      "at": "2026-12-19T19:45:20.717Z",
+      "atBeijing": "2026-12-20 03:45:20",
+      "status": "ok",
+      "ok": 4,
+      "noNumber": 9,
+      "failed": 0,
+      "changes": [
+        {
+          "kind": "snippet",
+          "message": "JoyCode：官方页面额度说明有变化"
+        }
+      ]
+    },
+    {
       "at": "2026-12-18T20:27:55.910Z",
       "atBeijing": "2026-12-19 04:27:55",
       "status": "ok",
@@ -831,29 +845,15 @@
           "message": "JoyCode：官方页面额度说明有变化"
         }
       ]
-    },
-    {
-      "at": "2026-10-19T21:00:02.455Z",
-      "atBeijing": "2026-10-20 05:00:02",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": [
-        {
-          "kind": "snippet",
-          "message": "JoyCode：官方页面额度说明有变化"
-        }
-      ]
     }
   ],
-  "lastSyncAt": "2026-12-18T20:27:55.910Z",
-  "lastSyncAtBeijing": "2026-12-19 04:30:41",
-  "lastSuccessAt": "2026-12-18T20:27:55.910Z",
+  "lastSyncAt": "2026-12-19T19:45:20.717Z",
+  "lastSyncAtBeijing": "2026-12-20 03:47:30",
+  "lastSuccessAt": "2026-12-19T19:45:20.717Z",
   "status": "ok",
   "counts": {
-    "ok": 3,
-    "noNumber": 10,
+    "ok": 4,
+    "noNumber": 9,
     "failed": 0
   },
   "platformCount": 13,

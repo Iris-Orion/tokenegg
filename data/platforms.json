@@ -40,7 +40,7 @@
         "url": "https://help.aliyun.com/zh/qwenwork/qw-personal-benefits",
         "label": "阿里云帮助中心 · 个人版权益",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:28:39.375Z",
+        "checkedAt": "2026-12-19T19:45:34.052Z",
         "snippet": [],
         "snippetHash": "e3b0c44298fc1c14",
         "matched": null,
@@ -92,7 +92,7 @@
         "url": "https://docs.trae.cn/ide_plans-and-billing",
         "label": "Trae 文档 · 套餐与计费",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:28:46.423Z",
+        "checkedAt": "2026-12-19T19:45:38.290Z",
         "snippet": [
           "| 每日签到 | 每天 50 积分（限时用户福利）。 | 31 个自然日 |",
           "| 每日签到 | 每天 150 积分。比免费用户多得 100 积分（限时用户福利）。 | 31 个自然日 |",
@@ -148,7 +148,7 @@
         "url": "https://office.xiaohuanxiong.com/pricing",
         "label": "办公小浣熊 · 定价页",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:29:01.371Z",
+        "checkedAt": "2026-12-19T19:45:50.845Z",
         "snippet": [],
         "snippetHash": "e3b0c44298fc1c14",
         "matched": null,
@@ -199,7 +199,7 @@
         "url": "https://docs.coze.cn/coze_pro_credits",
         "label": "扣子文档 · 积分",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:29:09.089Z",
+        "checkedAt": "2026-12-19T19:45:59.071Z",
         "snippet": [],
         "snippetHash": "e3b0c44298fc1c14",
         "matched": null,
@@ -250,7 +250,7 @@
         "url": "https://agent.minimaxi.com/docs/code/account/usage",
         "label": "MiniMax Agent 文档 · Token Plan 与积分",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:29:20.854Z",
+        "checkedAt": "2026-12-19T19:46:12.012Z",
         "snippet": [],
         "snippetHash": "e3b0c44298fc1c14",
         "matched": null,
@@ -301,7 +301,7 @@
         "url": "https://autoclaw.zhipuai.cn/",
         "label": "AutoClaw 官网 FAQ",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:29:24.269Z",
+        "checkedAt": "2026-12-19T19:46:15.220Z",
         "snippet": [],
         "snippetHash": "e3b0c44298fc1c14",
         "matched": null,
@@ -359,7 +359,7 @@
         "url": "https://www.workbuddy.cn/pricing/",
         "label": "WorkBuddy 官网 · 定价",
         "status": "ok",
-        "checkedAt": "2026-12-18T20:29:38.015Z",
+        "checkedAt": "2026-12-19T19:46:24.718Z",
         "snippet": [
           "体验版",
           "* 每月 500 积分",
@@ -367,7 +367,7 @@
         ],
         "snippetHash": "6a2987905e2c824c",
         "matched": "体验版 500 积分，免费尝鲜 限时免费 00/月 免费试用 * 每月 500 积分",
-        "lastOkAt": "2026-12-18T20:29:38.015Z",
+        "lastOkAt": "2026-12-19T19:46:24.718Z",
         "fetchedVia": "reader",
         "archivedAt": null,
         "error": null,
@@ -419,14 +419,14 @@
         "url": "https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l",
         "label": "百度智能云文档 · DuMate 计费说明",
         "status": "ok",
-        "checkedAt": "2026-12-18T20:29:51.924Z",
+        "checkedAt": "2026-12-19T19:46:37.153Z",
         "snippet": [
           "当前全部用户（包括免费版及付费订阅版）限时每日可通过签到领取 500 积分（其中仅移动端签到可领取200积分、至PC端签到后可再领取300积分，PC端直接签到可领取500积分），后续百度有权依据实际情况调整赠送积分机制，以客户端内实际赠送规则为准。",
           "* 赠送积分：DuMate 免费赠送的积分，如当前每日签到领取的积分，存在有效期，有效期结束后清零。"
         ],
         "snippetHash": "b6f0c8796d6e12a7",
         "matched": "每日可通过签到领取 500 积分",
-        "lastOkAt": "2026-12-18T20:29:51.924Z",
+        "lastOkAt": "2026-12-19T19:46:37.153Z",
         "fetchedVia": "reader",
         "archivedAt": null,
         "error": null,
@@ -475,7 +475,7 @@
         "url": "https://marvis.qq.com/docs",
         "label": "Marvis 官网 · 产品文档",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:30:04.428Z",
+        "checkedAt": "2026-12-19T19:46:46.044Z",
         "snippet": [],
         "snippetHash": "e3b0c44298fc1c14",
         "matched": null,
@@ -528,7 +528,7 @@
         "url": "https://catpaw.meituan.com/docs",
         "label": "CatPaw 官网文档",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:30:13.347Z",
+        "checkedAt": "2026-12-19T19:46:56.810Z",
         "snippet": [],
         "snippetHash": "e3b0c44298fc1c14",
         "matched": null,
@@ -579,21 +579,21 @@
       "officialResult": {
         "url": "https://joycode.jd.com/pricing/",
         "label": "JoyCode 官网 · 定价",
-        "status": "no-number",
-        "checkedAt": "2026-12-18T20:30:23.478Z",
+        "status": "ok",
+        "checkedAt": "2026-12-19T19:47:13.077Z",
         "snippet": [
-          "¥0/用户/月 限时免费",
-          "席位资源限额：10000积分",
-          "席位资源限额：80000积分",
-          "* 团队级RepoWiki限时免费"
+          "¥0 /用户/月 限时免费",
+          "席位资源限额： 10000积分",
+          "席位资源限额： 80000积分",
+          "团队级RepoWiki限时免费"
         ],
-        "snippetHash": "e7e241cdaae3c833",
-        "matched": null,
-        "lastOkAt": "2026-12-02T13:48:28.062Z",
-        "fetchedVia": "reader",
+        "snippetHash": "42633fb1cee9aca1",
+        "matched": "席位资源限额： 10000积分",
+        "lastOkAt": "2026-12-19T19:47:13.077Z",
+        "fetchedVia": "direct",
         "archivedAt": null,
         "error": null,
-        "snippetChangedAt": "2026-12-03T18:04:49.137Z"
+        "snippetChangedAt": "2026-12-19T19:47:13.077Z"
       }
     },
     {
@@ -637,7 +637,7 @@
         "url": "https://www.ant-ling.com/zh/",
         "label": "百灵官网",
         "status": "no-number",
-        "checkedAt": "2026-12-18T20:30:33.735Z",
+        "checkedAt": "2026-12-19T19:47:23.568Z",
         "snippet": [
           "以更少 token 输出换取同等智能表现，兼顾高智能与高性价比"
         ],
@@ -692,7 +692,7 @@
         "url": "https://docs.cnb.cool/zh/pricing.html",
         "label": "CNB 文档 · 定价",
         "status": "ok",
-        "checkedAt": "2026-12-18T20:30:40.179Z",
+        "checkedAt": "2026-12-19T19:47:29.403Z",
         "snippet": [
           "* 免费额度说明",
           "免费额度 + 超额按量计费。免费额度用尽后，相关能力将受限。例如 AI Credits 用尽后，NPC 等 AI 能力将不可用。",
@@ -701,7 +701,7 @@
         ],
         "snippetHash": "9e555b3983815865",
         "matched": "AI Credits | 500 credits/月",
-        "lastOkAt": "2026-12-18T20:30:40.179Z",
+        "lastOkAt": "2026-12-19T19:47:29.403Z",
         "fetchedVia": "reader",
         "archivedAt": null,
         "error": null,
@@ -709,5 +709,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-18T20:27:55.910Z"
+  "lastUpdated": "2026-12-19T19:45:20.717Z"
 }
