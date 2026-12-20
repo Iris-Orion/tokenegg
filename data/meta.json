@@ -1,6 +1,24 @@
 {
   "history": [
     {
+      "at": "2026-12-20T19:57:45.833Z",
+      "atBeijing": "2026-12-21 03:57:45",
+      "status": "ok",
+      "ok": 3,
+      "noNumber": 10,
+      "failed": 0,
+      "changes": [
+        {
+          "kind": "snippet",
+          "message": "JoyCode：官方页面额度说明有变化"
+        },
+        {
+          "kind": "quota",
+          "message": "JoyCode：官方页面不再写明数字，沿用上次的 10000 积分 / 月"
+        }
+      ]
+    },
+    {
       "at": "2026-12-19T19:45:20.717Z",
       "atBeijing": "2026-12-20 03:45:20",
       "status": "ok",
@@ -831,29 +849,15 @@
       "noNumber": 7,
       "failed": 0,
       "changes": []
-    },
-    {
-      "at": "2026-10-20T19:58:03.434Z",
-      "atBeijing": "2026-10-21 03:58:03",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": [
-        {
-          "kind": "snippet",
-          "message": "JoyCode：官方页面额度说明有变化"
-        }
-      ]
     }
   ],
-  "lastSyncAt": "2026-12-19T19:45:20.717Z",
-  "lastSyncAtBeijing": "2026-12-20 03:47:30",
-  "lastSuccessAt": "2026-12-19T19:45:20.717Z",
+  "lastSyncAt": "2026-12-20T19:57:45.833Z",
+  "lastSyncAtBeijing": "2026-12-21 04:00:00",
+  "lastSuccessAt": "2026-12-20T19:57:45.833Z",
   "status": "ok",
   "counts": {
-    "ok": 4,
-    "noNumber": 9,
+    "ok": 3,
+    "noNumber": 10,
     "failed": 0
   },
   "platformCount": 13,
