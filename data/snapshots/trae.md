@@ -1,4 +1,4 @@
-<!-- https://docs.trae.cn/ide_plans-and-billing fetched 2026-12-20T19:58:06.600Z -->
+<!-- https://docs.trae.cn/ide_plans-and-billing fetched 2026-12-21T22:58:07.018Z -->
 Title: 套餐与计费
 
 URL Source: https://docs.trae.cn/ide_plans-and-billing
@@ -231,10 +231,4 @@ TRAE 提供多档付费会员套餐。各档套餐的价格和权益如下，你
 [常见问题](https://docs.trae.cn/ide_plans-and-billing#hRhfOYQWS "常见问题")
 
 [如何签到领积分？](https://docs.trae.cn/ide_plans-and-billing#hxcRQybwg "如何签到领积分？")
-
-X
-
-100%
-
-![Image 4](https://docs.trae.cn/ide_plans-and-billing)
 
