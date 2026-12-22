@@ -1,4 +1,4 @@
-<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-21T22:58:02.787Z -->
+<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-22T21:25:03.504Z -->
 Title: 个人版权益
 
 URL Source: https://help.aliyun.com/zh/qwenwork/qw-personal-benefits
@@ -14,522 +14,150 @@ Markdown Content:
 
 [](https://www.aliyun.com/search?from=h5-global-nav-search)
 
-[![Image 1](https://img.alicdn.com/imgextra/i2/O1CN01bYc1m81RrcSAyOjMu_!!6000000002165-54-tps-60-60.apng) AI 助理](https://www.aliyun.com/ai-assistant?displayMode=side)[文档](https://help.aliyun.com/)[备案](https://beian.aliyun.com/)[控制台](https://home.console.aliyun.com/home/dashboard/ProductAndService)[注册](https://account.aliyun.com/register/qr_register.htm?oauth_callback=https%3A%2F%2Fhelp.aliyun.com%2Fzh%2Fqwenwork%2Fpersonal-benefits)[登录](https://account.aliyun.com/login/login.htm?oauth_callback=https%3A%2F%2Fhelp.aliyun.com%2Fzh%2Fqwenwork%2Fpersonal-benefits)
-
-[官方文档](https://help.aliyun.com/zh)
-
-[千问办公](https://help.aliyun.com/zh/qwenwork/)
-
-[有奖调研](https://survey.aliyun.com/apps/zhiliao/u72JLBHwp?ID=XX&WAY=1)
-
-输入文档关键字查找
-
-人工智能与机器学习
-
-人工智能平台
-*   [人工智能平台 PAI](https://help.aliyun.com/zh/pai/)
-*   [智能计算灵骏](https://help.aliyun.com/zh/product/435019.html)
-
-模型平台与服务
-*   [大模型服务平台百炼](https://help.aliyun.com/zh/model-studio/)
-*   [向量检索服务 DashVector](https://help.aliyun.com/zh/product/2510217.html)
-
-智能搜索与推荐
-*   [智能推荐 AIRec（文档停止维护）](https://help.aliyun.com/zh/airec/)
-*   [智能开放搜索 OpenSearch](https://help.aliyun.com/zh/open-search/)
-*   [AI 原生搜索 CleverSee](https://help.aliyun.com/zh/product/3037946.html)
-
-视觉智能
-*   [文字识别](https://help.aliyun.com/zh/ocr/)
-*   [视觉智能开放平台（文档停止维护）](https://help.aliyun.com/zh/viapi/)
-*   [图像搜索](https://help.aliyun.com/zh/image-search/)
-*   [智能视觉生产（文档停止维护）](https://help.aliyun.com/zh/product/133692.html)
-
-自然语言处理
-*   [自然语言处理](https://help.aliyun.com/zh/product/60058.html)
-*   [地址标准化](https://help.aliyun.com/zh/address-purification/)
-*   [机器翻译](https://help.aliyun.com/zh/machine-translation/)
-*   [文档智能](https://help.aliyun.com/zh/document-mind/)
-
-智能语音交互
-*   [智能语音交互](https://help.aliyun.com/zh/isi/)
-
-决策智能
-*   [优化求解器](https://help.aliyun.com/zh/optimization-solver/)
-
-AI应用
-*   [数知地球 AI Earth](https://help.aliyun.com/zh/product/127787.html)
-*   [虚拟数字人（文档停止维护）](https://help.aliyun.com/zh/avatar/)
-*   [工作学习 AI 助手通义听悟](https://help.aliyun.com/zh/tingwu/)
-*   [角色对话智能体通义星尘](https://help.aliyun.com/zh/product/2861601.html)
-*   [企业 Agent 应用平台](https://help.aliyun.com/zh/product/2987146.html)
-*   [Agent 观测与优化 AgentLoop](https://help.aliyun.com/zh/product/3033820.html)
-*   [电商经营助手](https://help.aliyun.com/zh/product/3037945.html)
-*   [全域智能运维平台 STAROps](https://help.aliyun.com/zh/starops/)
-*   [千问办公](https://help.aliyun.com/zh/qwenwork/)
-*   [睿译宝](https://help.aliyun.com/zh/rtb/)
-*   [睿呼宝](https://help.aliyun.com/zh/product/3052156.html)
-*   [QwenNote](https://help.aliyun.com/zh/product/3059215.html)
-
-行业智能
-*   [交通云控平台](https://help.aliyun.com/zh/ctcc/)
-*   [工业大脑](https://help.aliyun.com/zh/industrial-intelligence/)
-*   [自动驾驶云开发平台](https://help.aliyun.com/zh/acdp/)
-*   [城市视觉智能引擎](https://help.aliyun.com/zh/product/129238.html)
-*   [基因分析平台](https://help.aliyun.com/zh/genomics/)
-*   [智慧教育平台](https://help.aliyun.com/zh/product/2627602.html)
-*   [智能科教内容生成平台](https://help.aliyun.com/zh/product/2846391.html)
-
-智能客服
-*   [伶鹊](https://help.aliyun.com/zh/ccs/)
-*   [智能对话机器人](https://help.aliyun.com/zh/beebot/)
-*   [智能外呼机器人](https://help.aliyun.com/zh/outboundbot/)
-*   [智能对话分析](https://help.aliyun.com/zh/sca/)
-*   [客服工作台](https://help.aliyun.com/zh/product/55138.html)
-*   [新零售智能助理（文档停止维护）](https://help.aliyun.com/zh/retailbot/)
-*   [智能双录质检](https://help.aliyun.com/zh/svqa/)
-
-Agent开发治理平台
-*   [多智能体治理与协作平台 AgentTeams](https://help.aliyun.com/zh/product/3034770.html)
-*   [智能体 AgentRun](https://help.aliyun.com/zh/product/3049178.html)
-*   [智能体构建和治理平台 AgentCore](https://help.aliyun.com/zh/product/3052261.html)
-
-计算
-
-云服务器
-*   [云服务器 ECS](https://help.aliyun.com/zh/ecs/)
-*   [轻量应用服务器](https://help.aliyun.com/zh/simple-application-server/)
-*   [专有宿主机](https://help.aliyun.com/zh/dedicated-host/)
-*   [云虚拟主机](https://help.aliyun.com/zh/cloud-web-hosting/)
-*   [弹性加速计算实例（文档停止维护）](https://help.aliyun.com/zh/eais/)
-*   [云盒](https://help.aliyun.com/zh/cloud-box/)
-
-AI 计算
-*   [GPU云服务器](https://help.aliyun.com/zh/egs/)
-*   [真武 PPU 云服务](https://help.aliyun.com/zh/product/2864431.html)
-
-边缘计算
-*   [边缘节点服务 ENS](https://help.aliyun.com/zh/ens/)
-*   [边缘网络加速](https://help.aliyun.com/zh/ena/)
-*   [视图计算](https://help.aliyun.com/zh/vecs/)
-
-无影
-*   [无影云电脑企业版](https://help.aliyun.com/zh/wuying-workspace/)
-*   [无影云电脑个人版](https://help.aliyun.com/zh/edsp/)
-*   [无影云应用](https://help.aliyun.com/zh/wuying-appstreaming/)
-*   [无影终端](https://help.aliyun.com/zh/wtc/)
-*   [无影云手机](https://help.aliyun.com/zh/ecp/)
-*   [无影 Agent 开发套件 AgentBay](https://help.aliyun.com/zh/agentbay/)
-
-高性能计算
-*   [弹性高性能计算](https://help.aliyun.com/zh/e-hpc/)
-
-Serverless 计算
-*   [函数计算](https://help.aliyun.com/zh/functioncompute/)
-*   [弹性容器实例](https://help.aliyun.com/zh/eci/)
-*   [容器计算服务 ACS](https://help.aliyun.com/zh/cs/)
-*   [智能体沙箱](https://help.aliyun.com/zh/agent-sandbox/)
-
-应用托管
-*   [计算巢服务](https://help.aliyun.com/zh/compute-nest/)
-*   [Serverless 应用引擎](https://help.aliyun.com/zh/sae/)
-
-操作系统
-*   [Alibaba Cloud Linux](https://help.aliyun.com/zh/alinux/)
-
-容器
-
-容器服务
-*   [容器服务 Kubernetes 版 ACK](https://help.aliyun.com/zh/ack/)
-*   [容器计算服务 ACS](https://help.aliyun.com/zh/cs/)
-*   [服务网格](https://help.aliyun.com/zh/asm/)
-*   [弹性容器实例](https://help.aliyun.com/zh/eci/)
-*   [容器镜像服务](https://help.aliyun.com/zh/acr/)
-
-存储
-
-基础存储服务
-*   [对象存储](https://help.aliyun.com/zh/oss/)
-*   [文件存储NAS](https://help.aliyun.com/zh/nas/)
-*   [文件存储 CPFS](https://help.aliyun.com/zh/cpfs/)
-*   [文件存储HDFS版](https://help.aliyun.com/zh/hdfs/)
-*   [表格存储 Tablestore](https://help.aliyun.com/zh/tablestore/)
-*   [数据库文件存储（文档停止维护）](https://help.aliyun.com/zh/dbfs/)
-*   [存储容量单位包](https://help.aliyun.com/zh/scu/)
-*   [KVCacheStore](https://help.aliyun.com/zh/product/3046865.html)
-
-存储数据服务
-*   [日志服务](https://help.aliyun.com/zh/sls/)
-*   [云备份](https://help.aliyun.com/zh/cloud-backup/)
-*   [数据灾备中心](https://help.aliyun.com/zh/bdrc/)
-*   [智能媒体管理](https://help.aliyun.com/zh/imm/)
-*   [网盘与相册服务](https://help.aliyun.com/zh/pds/)
-
-数据迁移与工具
-*   [闪电立方](https://help.aliyun.com/zh/data-transport/)
-*   [云存储网关](https://help.aliyun.com/zh/csg/)
-*   [在线迁移服务](https://help.aliyun.com/zh/data-online-migration/)
-
-混合云存储
-*   [混合云存储](https://help.aliyun.com/zh/hcs/)
-*   [混合云容灾服务](https://help.aliyun.com/zh/hdr/)
-
-网络与CDN
-
-云上网络
-*   [负载均衡](https://help.aliyun.com/zh/slb/)
-*   [弹性公网IP](https://help.aliyun.com/zh/eip/)
-*   [任播弹性公网IP](https://help.aliyun.com/zh/anycast-eip/)
-*   [云数据传输](https://help.aliyun.com/zh/cdt/)
-*   [共享带宽](https://help.aliyun.com/zh/internet-shared-bandwidth/)
-*   [共享流量包](https://help.aliyun.com/zh/dtp/)
-*   [专有网络VPC](https://help.aliyun.com/zh/vpc/)
-*   [NAT网关](https://help.aliyun.com/zh/nat-gateway/)
-*   [私网连接](https://help.aliyun.com/zh/privatelink/)
-*   [云解析 PrivateZone](https://help.aliyun.com/zh/product/64583.html)
-*   [网络智能服务](https://help.aliyun.com/zh/nis/)
-*   [IPv6 网关](https://help.aliyun.com/zh/ipv6-gateway/)
-*   [出口代理网关](https://help.aliyun.com/zh/product/3052623.html)
-
-跨地域网络
-*   [云企业网](https://help.aliyun.com/zh/cen/)
-*   [全球加速](https://help.aliyun.com/zh/ga/)
-
-混合云网络
-*   [VPN网关](https://help.aliyun.com/zh/vpn/)
-*   [智能接入网关](https://help.aliyun.com/zh/sag/)
-*   [高速通道](https://help.aliyun.com/zh/express-connect/)
-*   [云连接器](https://help.aliyun.com/zh/cloud-connector/)
-*   [5G高速上云服务（文档停止维护）](https://help.aliyun.com/zh/5gcc/)
-
-CDN
-*   [CDN](https://help.aliyun.com/zh/cdn/)
-*   [边缘安全加速](https://help.aliyun.com/zh/edge-security-acceleration/)
-
-产品选型与组网设计
-*   [网络服务选型指南](https://help.aliyun.com/zh/product/2838866.html)
-*   [云网络规划设计](https://help.aliyun.com/zh/cloud-network-well-architected-design/)
-
-安全
-
-AI 安全
-*   [智能体安全中心](https://help.aliyun.com/zh/asc/)
-*   [AI 数据标识](https://help.aliyun.com/zh/ai-deepsign/)
-*   [AI 安全护栏](https://help.aliyun.com/zh/product/28415.html)
-
-身份与数据安全
-*   [应用身份服务 (IDaaS)](https://help.aliyun.com/zh/idaas/)
-*   [运维安全中心（堡垒机）](https://help.aliyun.com/zh/bh/)
-*   [数字证书管理服务（原SSL证书）](https://help.aliyun.com/zh/ssl-certificate/)
-*   [数据安全中心](https://help.aliyun.com/zh/dsc/)
-*   [密钥管理服务](https://help.aliyun.com/zh/kms/)
-*   [蚂蚁隐私计算服务平台](https://help.aliyun.com/zh/product/356643.html)
-*   [访问控制](https://help.aliyun.com/zh/ram/)
-
-业务安全与安全服务
-*   [实人认证](https://help.aliyun.com/zh/id-verification/)
-*   [风险识别](https://help.aliyun.com/zh/fraud-detection/)
-*   [验证码](https://help.aliyun.com/zh/captcha/)
-*   [安全管家](https://help.aliyun.com/zh/mss/)
-*   [跨链数据连接服务](https://help.aliyun.com/zh/product/169830.html)
-*   [区块链服务](https://help.aliyun.com/zh/product/84950.html)
-*   [分布式数字身份](https://help.aliyun.com/zh/product/165833.html)
-
-云安全
-*   [云安全中心](https://help.aliyun.com/zh/security-center/)
-*   [DDoS防护](https://help.aliyun.com/zh/anti-ddos/)
-*   [Web应用防火墙](https://help.aliyun.com/zh/waf/)
-*   [云防火墙](https://help.aliyun.com/zh/cloud-firewall/)
-*   [办公安全平台](https://help.aliyun.com/zh/sase/)
-*   [代码安全](https://help.aliyun.com/zh/code-security/)
-
-中间件
-
-微服务工具与平台
-*   [微服务引擎](https://help.aliyun.com/zh/mse/)
-*   [企业级分布式应用服务](https://help.aliyun.com/zh/edas/)
-*   [应用高可用服务](https://help.aliyun.com/zh/ahas/)
-*   [服务网格](https://help.aliyun.com/zh/asm/)
-*   [分布式任务调度](https://help.aliyun.com/zh/schedulerx/)
-*   [金融分布式架构](https://help.aliyun.com/zh/product/130189.html)
-*   [SOFAStack API 统一网关](https://help.aliyun.com/zh/sofa-apigateway/)
-
-云消息队列
-*   [云消息队列 RocketMQ 版](https://help.aliyun.com/zh/apsaramq-for-rocketmq/)
-*   [云消息队列 Kafka 版](https://help.aliyun.com/zh/apsaramq-for-kafka/)
-*   [云消息队列 RabbitMQ 版](https://help.aliyun.com/zh/apsaramq-for-rabbitmq/)
-*   [云消息队列 MQTT 版](https://help.aliyun.com/zh/apsaramq-for-mqtt/)
-*   [轻量消息队列（原 MNS）](https://help.aliyun.com/zh/mns/)
-
-应用集成
-*   [API 网关](https://help.aliyun.com/zh/api-gateway/)
-*   [云工作流](https://help.aliyun.com/zh/product/113549.html)
-*   [事件总线](https://help.aliyun.com/zh/eventbridge/)
-
-云原生可观测
-*   [应用实时监控服务](https://help.aliyun.com/zh/arms/)
-*   [可观测监控 Prometheus 版](https://help.aliyun.com/zh/prometheus/)
-*   [可观测可视化 Grafana 版](https://help.aliyun.com/zh/grafana/)
-*   [可观测链路 OpenTelemetry 版](https://help.aliyun.com/zh/opentelemetry/)
-*   [性能测试](https://help.aliyun.com/zh/pts/)
-*   [全域智能运维平台 STAROps](https://help.aliyun.com/zh/product/3027368.html)
-
-数据库
-
-瑶池数据库
-*   [瑶池控制台](https://help.aliyun.com/zh/product/2842933.html)
-
-关系型数据库
-*   [云原生数据库 PolarDB](https://help.aliyun.com/zh/polardb/)
-*   [云数据库 RDS](https://help.aliyun.com/zh/rds/)
-*   [云数据库 OceanBase 版（文档停止维护）](https://help.aliyun.com/zh/product/26458.html)
-
-NoSQL 数据库
-*   [云数据库 Tair（兼容 Redis®）](https://help.aliyun.com/zh/redis/)
-*   [云原生多模数据库 Lindorm](https://help.aliyun.com/zh/lindorm/)
-*   [云数据库 MongoDB 版](https://help.aliyun.com/zh/mongodb/)
-*   [时间序列数据库 TSDB](https://help.aliyun.com/zh/product/54825.html)
-*   [图数据库](https://help.aliyun.com/zh/gdb/)
-*   [云数据库 Memcache 版](https://help.aliyun.com/zh/memcache/)
-*   [云数据库Cassandra版（文档停止维护）](https://help.aliyun.com/zh/product/126560.html)
-*   [云数据库HBase版](https://help.aliyun.com/zh/hbase/)
-
-数据库平台与服务
-*   [云数据库专属集群](https://help.aliyun.com/zh/product/156215.html)
-
-数据仓库
-*   [云原生数据仓库AnalyticDB](https://help.aliyun.com/zh/analyticdb/)
-*   [云数据库 ClickHouse](https://help.aliyun.com/zh/clickhouse/)
-*   [云数据库 SelectDB 版](https://help.aliyun.com/zh/selectdb/)
-
-数据库管理工具
-*   [数据管理 DMS](https://help.aliyun.com/zh/dms/)
-*   [数据传输服务](https://help.aliyun.com/zh/dts/)
-*   [数据库自治服务](https://help.aliyun.com/zh/das/)
-*   [数据库和应用迁移](https://help.aliyun.com/zh/product/53556.html)
-*   [数据库网关 （文档停止维护）](https://help.aliyun.com/zh/product/117995.html)
-
-AI 原生数据库
-*   [AI 原生数据库服务](https://help.aliyun.com/zh/product/3033504.html)
-*   [物理 AI 数据智能体](https://help.aliyun.com/zh/physdata-agent/)
-*   [智能体数据库](https://help.aliyun.com/zh/apsaralakebase/)
-
-从这里开始
-
-[新手指南](https://help.aliyun.com/zh/product/47310.html)
-
-[云采用框架](https://help.aliyun.com/zh/caf/)
-
-[卓越架构](https://help.aliyun.com/zh/product/2362200.html)
-
-[阿里云安全指南](https://help.aliyun.com/zh/acsg/)
-
-大数据计算
-
-数据计算与分析
-*   [云原生大数据计算服务 MaxCompute](https://help.aliyun.com/zh/maxcompute/)
-*   [实时数仓 Hologres](https://help.aliyun.com/zh/hologres/)
-*   [实时计算 Flink版](https://help.aliyun.com/zh/flink/)
-*   [检索分析服务 Elasticsearch版](https://help.aliyun.com/zh/es/)
-*   [向量检索服务 Milvus 版](https://help.aliyun.com/zh/milvus/)
-*   [图计算服务 GraphCompute（文档停止维护）](https://help.aliyun.com/zh/graph-compute/)
-*   [Cloudera CDP 企业数据云平台](https://help.aliyun.com/zh/cdp/)
-*   [AI 原生大数据服务](https://help.aliyun.com/zh/product/3053749.html)
-
-数据湖
-*   [开源大数据平台 E-MapReduce](https://help.aliyun.com/zh/emr/)
-*   [数据湖构建](https://help.aliyun.com/zh/dlf/)
-
-数据应用与可视化
-*   [DataV数据可视化](https://help.aliyun.com/zh/datav/)
-*   [智能商业分析 Quick BI](https://help.aliyun.com/zh/quick-bi/)
-*   [智能用户增长](https://help.aliyun.com/zh/product/132007.html)
-*   [全域采集与增长分析](https://help.aliyun.com/zh/product/194063.html)
-
-数据开发与服务
-*   [大数据开发治理平台 DataWorks](https://help.aliyun.com/zh/dataworks/)
-*   [数据总线 DataHub](https://help.aliyun.com/zh/datahub/)
-*   [大数据专家服务](https://help.aliyun.com/zh/bigdata-expert-service/)
-*   [数据资源平台（文档停止维护）](https://help.aliyun.com/zh/drp/)
-*   [智能数据建设与治理 Dataphin](https://help.aliyun.com/zh/dataphin/)
-
-媒体服务
-
-视频服务
-*   [视频直播](https://help.aliyun.com/zh/live/)
-*   [视频点播](https://help.aliyun.com/zh/vod/)
-*   [音视频通信](https://help.aliyun.com/zh/product/61399.html)
-
-媒体处理与内容生产
-*   [智能媒体服务](https://help.aliyun.com/zh/ims/)
-*   [媒体处理](https://help.aliyun.com/zh/mps/)
-
-媒体开发服务
-*   [音视频终端 SDK](https://help.aliyun.com/zh/apsara-video-sdk/)
-
-企业服务与云通信
-
-企业云服务
-*   [云采销（文档停止维护）](https://help.aliyun.com/zh/csp/)
-*   [能耗宝](https://help.aliyun.com/zh/energy-expert/)
-*   [场景金融链接器](https://help.aliyun.com/zh/sfc/)
-*   [云行情](https://help.aliyun.com/zh/cloudquotation/)
-*   [营销引擎](https://help.aliyun.com/zh/me/)
-*   [企业商城 LinkedMall](https://help.aliyun.com/zh/linkedmall/)
-*   [移动研发平台](https://help.aliyun.com/zh/product/434086.html)
-*   [多端低代码开发平台魔笔](https://help.aliyun.com/zh/mobi/)
-*   [云原生应用组装平台 BizWorks](https://help.aliyun.com/zh/bizworks/)
-*   [机器人流程自动化](https://help.aliyun.com/zh/rpa/)
-*   [云渲染（文档停止维护）](https://help.aliyun.com/zh/gcs/)
-*   [Salesforce on Alibaba Cloud](https://help.aliyun.com/zh/sfoa/)
-*   [信息查询服务](https://help.aliyun.com/zh/product/2837261.html)
-*   [云游戏平台（文档停止维护）](https://help.aliyun.com/zh/product/171674.html)
-
-企业基础服务
-*   [云市场](https://help.aliyun.com/zh/marketplace/)
-
-企业办公协同
-*   [专有钉钉（文档停止维护）](https://help.aliyun.com/zh/product/150643.html)
-*   [钉钉会议](https://help.aliyun.com/zh/product/139635.html)
-*   [阿里邮箱](https://help.aliyun.com/zh/product/35466.html)
-*   [邮件推送](https://help.aliyun.com/zh/direct-mail/)
-*   [智能邮件营销服务](https://help.aliyun.com/zh/sendify/)
-*   [宜搭](https://help.aliyun.com/zh/product/429784.html)
-
-云通信
-*   [短信服务](https://help.aliyun.com/zh/sms/)
-*   [语音服务](https://help.aliyun.com/zh/vms/)
-*   [号码隐私保护](https://help.aliyun.com/zh/pnp/)
-*   [号码认证服务](https://help.aliyun.com/zh/pnvs/)
-*   [号码百科](https://help.aliyun.com/zh/cpns/)
-*   [智能联络中心](https://help.aliyun.com/zh/aiccs/)
-*   [Chat App 消息服务](https://help.aliyun.com/zh/chatapp/)
-
-域名与网站
-
-域名与备案服务
-*   [域名](https://help.aliyun.com/zh/dws/)
-*   [备案](https://help.aliyun.com/zh/icp-filing/)
-*   [云解析DNS](https://help.aliyun.com/zh/dns/)
-*   [AI 建站万小智](https://help.aliyun.com/zh/website/)
-*   [Agent可信服务](https://help.aliyun.com/zh/product/3046793.html)
-
-知识产权服务
-*   [商标服务](https://help.aliyun.com/zh/trademark/)
-*   [知识产权服务](https://help.aliyun.com/zh/copyright-and-patent-service/)
-
-终端用户计算
-
-无影
-*   [无影云电脑企业版](https://help.aliyun.com/zh/wuying-workspace/)
-*   [无影云电脑个人版](https://help.aliyun.com/zh/edsp/)
-*   [无影 Agent 专属云电脑](https://help.aliyun.com/zh/jvs/)
-*   [无影云手机](https://help.aliyun.com/zh/ecp/)
-*   [无影终端](https://help.aliyun.com/zh/wtc/)
-*   [无影云应用](https://help.aliyun.com/zh/wuying-appstreaming/)
-*   [无影 Agent 开发套件 AgentBay](https://help.aliyun.com/zh/agentbay/)
-
-物联网
-
-物联网云服务
-*   [物联网无线连接服务](https://help.aliyun.com/zh/iotmcp/)
-*   [物联网平台（文档停止维护）](https://help.aliyun.com/zh/iot/)
-*   [物联网智能视频服务（文档停止维护）](https://help.aliyun.com/zh/linkvisual/)
-*   [IoT设备身份认证（文档停止维护）](https://help.aliyun.com/zh/iot-device-id/)
-*   [IoT安全运营中心（文档停止维护）](https://help.aliyun.com/zh/soc/)
-*   [物联网络管理平台（文档停止维护）](https://help.aliyun.com/zh/link-wan/)
-*   [物联网应用开发](https://help.aliyun.com/zh/iot-studio/)
-
-行业物联网
-*   [生活物联网平台（飞燕平台）](https://help.aliyun.com/zh/product/123207.html)
-*   [云价签 （文档停止维护）](https://help.aliyun.com/zh/cloudesl/)
-*   [工业互联网平台（文档停止维护）](https://help.aliyun.com/zh/iiot/)
-
-开发工具
-
-API 与工具
-*   [云命令行](https://help.aliyun.com/zh/cloud-shell/)
-*   [OpenAPI Explorer](https://help.aliyun.com/zh/openapi/)
-*   [阿里云SDK](https://help.aliyun.com/zh/sdk/)
-*   [阿里云CLI](https://help.aliyun.com/zh/cli/)
-*   [资源编排](https://help.aliyun.com/zh/ros/)
-*   [云控制API](https://help.aliyun.com/zh/cloud-control-api/)
-*   [Terraform](https://help.aliyun.com/zh/terraform/)
-*   [Pulumi](https://help.aliyun.com/zh/pulumi/)
-*   [Ansible](https://help.aliyun.com/zh/ansible/)
-*   [云插件](https://help.aliyun.com/zh/product/29966.html)
-*   [云 Agent 服务目录](https://help.aliyun.com/zh/skillsportal/)
-
-云效DevOps
-*   [云效](https://help.aliyun.com/zh/yunxiao/)
-*   [Qoder CN 系列](https://help.aliyun.com/zh/lingma/)
-
-开发与运维
-*   [移动研发平台](https://help.aliyun.com/zh/product/434086.html)
-*   [多端低代码开发平台魔笔](https://help.aliyun.com/zh/mobi/)
-*   [云原生应用组装平台 BizWorks](https://help.aliyun.com/zh/bizworks/)
-*   [API 网关](https://help.aliyun.com/zh/api-gateway/)
-*   [移动开发平台 mPaaS](https://help.aliyun.com/zh/product/49548.html)
-
-Serverless
-
-计算
-*   [函数计算](https://help.aliyun.com/zh/functioncompute/)
-*   [Serverless 应用引擎](https://help.aliyun.com/zh/sae/)
-
-应用集成
-*   [云原生应用开发平台](https://help.aliyun.com/zh/cap/)
-*   [云工作流](https://help.aliyun.com/zh/product/113549.html)
-*   [事件总线](https://help.aliyun.com/zh/eventbridge/)
-*   [轻量消息队列（原 MNS）](https://help.aliyun.com/zh/mns/)
-
-专有云
-
-[飞天企业版](https://help.aliyun.com/apsara/enterprise.html)
-
-迁移与运维管理
-
-运维与监控
-*   [日志服务](https://help.aliyun.com/zh/sls/)
-*   [应用实时监控服务](https://help.aliyun.com/zh/arms/)
-*   [可观测监控 Prometheus 版](https://help.aliyun.com/zh/prometheus/)
-*   [可观测可视化 Grafana 版](https://help.aliyun.com/zh/grafana/)
-*   [可观测链路 OpenTelemetry 版](https://help.aliyun.com/zh/opentelemetry/)
-*   [系统运维管理](https://help.aliyun.com/zh/oos/)
-*   [云监控](https://help.aliyun.com/zh/cms/)
-*   [云网管](https://help.aliyun.com/zh/cmn/)
-*   [运维事件中心](https://help.aliyun.com/zh/oic/)
-*   [智能顾问](https://help.aliyun.com/zh/product/65862.html)
-*   [应用诊断分析平台](https://help.aliyun.com/zh/atp/)
-*   [弹性伸缩](https://help.aliyun.com/zh/auto-scaling/)
-
-云管理
-*   [AI 云治理中心](https://help.aliyun.com/zh/cgc/)
-*   [操作审计](https://help.aliyun.com/zh/actiontrail/)
-*   [配置审计](https://help.aliyun.com/zh/product/127306.html)
-*   [访问控制](https://help.aliyun.com/zh/ram/)
-*   [智能体身份 Agent Identity](https://help.aliyun.com/zh/agentidentity/)
-*   [资源管理](https://help.aliyun.com/zh/resource-management/)
-*   [配额中心](https://help.aliyun.com/zh/quota-center/)
-*   [云速搭](https://help.aliyun.com/zh/cadt/)
-*   [服务目录](https://help.aliyun.com/zh/service-catalog/)
-*   [云SSO](https://help.aliyun.com/zh/cloudsso/)
-*   [智能云管理 OpenAgent](https://help.aliyun.com/zh/product/3046228.html)
-
-备份与迁移
-*   [云备份](https://help.aliyun.com/zh/cloud-backup/)
-*   [数据管理 DMS](https://help.aliyun.com/zh/dms/)
-*   [数据传输服务](https://help.aliyun.com/zh/dts/)
-*   [搬站上云](https://help.aliyun.com/zh/cmh/)
-*   [服务器迁移中心](https://help.aliyun.com/zh/smc/)
-*   [全域智能运维平台 STAROps](https://help.aliyun.com/zh/starops/)
-
-解决方案
-
-[专属钉钉](https://help.aliyun.com/zh/product/157323.html)
-
-[阿里云电子政务云](https://help.aliyun.com/zh/govcloud/)
-
-[MindSphere on Alibaba Cloud](https://help.aliyun.com/zh/mdsp/)
-
-[SAP 解决方案](ht
+[![Image 1](https://img.alicdn.com/imgextra/i2/O1CN01bYc1m81RrcSAyOjMu_!!6000000002165-54-tps-60-60.apng) AI 助理](https://www.aliyun.com/ai-assistant?displayMode=side)[文档](https://help.aliyun.com/)[备案](https://beian.aliyun.com/)[控制台](https://home.console.aliyun.com/home/dashboard/ProductAndService)
+
+[官方文档](https://help.aliyun.com/en)
+
+*   [产品简介](https://help.aliyun.com/zh/qwenwork/product-overview/)
+*   [入门指南](https://help.aliyun.com/zh/qwenwork/getting-start/)
+*   [产品权益](https://help.aliyun.com/zh/qwenwork/product-benefits/)
+*   [核心能力](https://help.aliyun.com/zh/qwenwork/core-competencies/)
+*   [电商版能力](https://help.aliyun.com/zh/qwenwork/e-commerce-capability/)
+*   [企业标准版能力](https://help.aliyun.com/zh/qwenwork/cn-enterprise-standard/)
+*   [企业旗舰版能力](https://help.aliyun.com/zh/qwenwork/enterprise-ultimate/)
+*   [开发者手册](https://help.aliyun.com/zh/qwenwork/developer-s-manual/)
+*   [餐饮版能力](https://help.aliyun.com/zh/qwenwork/cn-app-directory-7106596/)
+*   [问题反馈](https://help.aliyun.com/zh/qwenwork/issue-feedback/)
+*   [常见问题](https://help.aliyun.com/zh/qwenwork/faq/)
+*   [动态与公告](https://help.aliyun.com/zh/qwenwork/updates-and-announcements/)
+
+[首页](https://help.aliyun.com/)[千问办公](https://help.aliyun.com/zh/qwenwork/)[产品权益](https://help.aliyun.com/zh/qwenwork/product-benefits/)个人版权益
+
+# 个人版权益
+
+更新时间：
+
+复制 MD 格式
+
+[产品详情](https://www.aliyun.com/product/qwenwork)
+
+[我的收藏](https://help.aliyun.com/my_favorites.html)
+
+从 2026 年 11 月 1 日 18:00:起，新注册和付费个人用户无每日登录赠送积分。活动期间，个人订阅会员用户使用标准模式，一线模型不限量免费畅用。
+
+## 一、如何使用 QwenWork 个人版
+
+QwenWork 的使用需要绑定一个组织，对于个人版 QwenWork，组织切换为“个人空间”即是进入个人版
+
+![Image 2: 产品界面](https://docs.qwenwork.cn/zh/images/qwenwork-2-0-a039e55b159afa49.png)
+## 二、订阅与充值
+
+### 2.1 个人版套餐
+
+#### 1. 套餐基本情况
+
+**支持购买方式：月付/连续包月/年付**
+
+**支持套餐：免费版/个人基础版/个人标准版/个人高级版**
+
+![Image 3: 个人版套餐权益](https://docs.qwenwork.cn/zh/images/qwenwork-personal-benefits-733049f77c0ddacc.png)
+**个人免费版****个人基础版****个人标准版****个人高级版**
+新用户赠送 限时 （3 个月有效期）300 积分 300 积分 300 积分 300 积分
+每月赠送 （每月 1 号）100 积分 100 积分 100 积分 100 积分
+订阅价格 0 元 28 元/月 连续包月 8 折 22 元/月 年付 7 折 235 元/年 98 元/月 连续包月 8 折 78 元/月 年付 7 折 823 元/年 198 元/月 连续包月 8 折 158 元/月 年付 7 折 1663 元/年
+每月套餐内积分 0 500 积分 2000 积分 4000 积分
+并行任务数 10 不限 不限 不限
+可发布网页数量 5 10 10 50
+云盘空间（网页版支持）10G 10G 10G 20G
+发布网页支持访问密码（网页版支持）❌✅✅✅
+发布网页支持数据库存储（网页版支持）❌✅✅✅
+
+**新用户注册赠送 限时：首次进入个人版（我的 AI 团队）赠送 300 积分，有效期 3 个月**
+
+[上一篇：产品权益](https://help.aliyun.com/zh/qwenwork/product-benefits/)[下一篇：兑换码兑换指引](https://help.aliyun.com/zh/qwenwork/redemption-guide-1)
+
+该文章对您有帮助吗？
+
+反馈
+
+### 为什么选择阿里云
+
+[什么是云计算](https://www.aliyun.com/about/what-is-cloud-computing)[全球基础设施](https://infrastructure.aliyun.com/)[技术领先](https://www.aliyun.com/why-us/leading-technology)[稳定可靠](https://www.aliyun.com/why-us/reliability)[安全合规](https://www.aliyun.com/why-us/security-compliance)[分析师报告](https://www.aliyun.com/analyst-reports)
+### 大模型
+
+[大模型服务平台](https://www.qianwenai.com/)[千问大模型](https://www.aliyun.com/product/tongyi)[模型市场](https://www.qianwenai.com/models)
+### 产品和定价
+
+[全部产品](https://www.aliyun.com/product/list)[免费试用](https://free.aliyun.com/)[产品动态](https://www.aliyun.com/product/news/)[产品定价](https://www.aliyun.com/price/detail)[配置报价器](https://www.aliyun.com/price/cpq/list)[云上成本管理](https://www.aliyun.com/price/cost-management)
+### 技术内容
+
+[技术解决方案](https://www.aliyun.com/solution/tech-solution)[帮助文档](https://help.aliyun.com/)[开发者社区](https://developer.aliyun.com/)[天池大赛](https://tianchi.aliyun.com/)[阿里云认证](https://edu.aliyun.com/)
+### 权益
+
+[免费试用](https://free.aliyun.com/)[解决方案免费试用](https://www.aliyun.com/solution/free)[高校计划](https://university.aliyun.com/)[推荐返现计划](https://dashi.aliyun.com/?ambRef=shouYeDaoHang2&pageCode=yunparterIndex)
+### 服务
+
+[基础服务](https://www.aliyun.com/service)[企业增值服务](https://www.aliyun.com/service/supportplans)[迁云服务](https://www.aliyun.com/service/devopsimpl/devopsimpl_cloudmigration_public_cn)[官网公告](https://www.aliyun.com/notice/)[健康看板](https://status.aliyun.com/)[信任中心](https://security.aliyun.com/trust-center)
+### 关注阿里云
+
+关注阿里云公众号或下载阿里云APP，关注云资讯，随时随地运维管控云服务
+
+![Image 4: 阿里云APP](https://img.alicdn.com/imgextra/i4/O1CN01XLesV31fkf7pYNATb_!!6000000004045-2-tps-400-400.png)![Image 5: 阿里云微信](https://img.alicdn.com/tfs/TB1AOdINW6qK1RjSZFmXXX0PFXa-258-258.jpg)
+联系我们：4008013260
+
+[法律声明](https://help.aliyun.com/product/67275.html)[Cookies 政策](https://terms.alicdn.com/legal-agreement/terms/platform_service/20220906101446934/20220906101446934.html)[廉正举报](https://aliyun.jubao.alibaba.com/?site=10_JTYWGW_XS_CNAQMCMH)[安全举报](https://report.aliyun.com/)[联系我们](https://www.aliyun.com/contact)[加入我们](https://careers.aliyun.com/)
+
+### 友情链接
+
+[阿里巴巴集团](https://www.alibabagroup.com/cn/global/home)[淘宝网](https://www.taobao.com/)[千问AI平台](https://www.qianwenai.com/)[千问办公](https://qwenwork.cn/?utm_source=aliyun_web&utm_content=home_bottom)[天猫](https://www.tmall.com/)[全球速卖通](https://www.aliexpress.com/)[阿里巴巴国际交易市场](https://www.alibaba.com/)[1688](https://www.1688.com/)[阿里妈妈](https://www.alimama.com/index.htm)[飞猪](https://www.fliggy.com/)[阿里云计算](https://www.aliyun.com/)[万网](https://wanwang.aliyun.com/)[高德](https://mobile.amap.com/)[UC](https://www.uc.cn/)[友盟](https://www.umeng.com/)[优酷](https://www.youku.com/)[钉钉](https://www.dingtalk.com/)[支付宝](https://www.alipay.com/)[达摩院](https://damo.alibaba.com/)[淘宝海外](https://world.taobao.com/)[阿里云盘](https://www.aliyundrive.com/)
+© 2009-现在 Aliyun.com 版权所有 增值电信业务经营许可证： [浙B2-20080101](http://beian.miit.gov.cn/) 域名注册服务机构许可： [浙D3-20210002](https://domain.miit.gov.cn/%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%9C%8D%E5%8A%A1%E6%9C%BA%E6%9E%84/%E4%BA%92%E8%81%94%E7%BD%91%E5%9F%9F%E5%90%8D/%E9%98%BF%E9%87%8C%E4%BA%91%E8%AE%A1%E7%AE%97%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8)
+
+[![Image 6](https://gw.alicdn.com/tfs/TB1GxwdSXXXXXa.aXXXXXXXXXXX-65-70.gif)](https://zzlz.gsxt.gov.cn/businessCheck/verifKey.do?showType=p&serial=91330106673959654P-SAIC_SHOW_10000091330106673959654P1782269316568&signData=MEUCIQDTH78jfQrqhsr99oZZLEZ9bvrSnyF%20tsaiBM1kAscJ1AIgWUzC8x%20mPem4t8XfwhDOOOIaNULiW8MBaKLkRHa0eWw%3D)[![Image 7: 浙公网安备 33010602009975号](https://img.alicdn.com/tfs/TB1..50QpXXXXX7XpXXXXXXXXXX-40-40.png)浙公网安备 33010602009975号](http://www.beian.gov.cn/portal/registerSystemInfo)[浙B2-20080101-4](https://beian.miit.gov.cn/)
+
+### [大模型](https://www.qianwenai.com/)
+
+一站式为企业和开发者提供大模型能力体系，大模型原生应用以及最佳解决方案，助力云上开发者轻松完成 AI 落地。
+
+### [产品](https://www.aliyun.com/product/list)
+
+精选产品[人工智能与机器学习](https://ai.aliyun.com/)[计算](https://www.aliyun.com/product/list/ecs)[容器](https://www.aliyun.com/product/aliware/containerservice)[存储](https://www.aliyun.com/storage/storage?spm=5176.19720258.J_2686872250.30.3f0e4ff6AwBQKs)[网络与CDN](https://www.aliyun.com/product/network/network)[安全](https://www.aliyun.com/product/list/security)[中间件](https://www.aliyun.com/product/list/aliware)[数据库](https://www.aliyun.com/product/outline/index?spm=5176.19720258.J_2686872250.45.3f0e4ff6AwBQKs)[大数据计算](https://www.aliyun.com/product/bigdata/apsarabigdata)媒体服务[企业服务与云通信](https://www.aliyun.com/product/list/ent-cmc)域名与网站 终端用户计算 Serverless[开发工具](https://www.aliyun.com/product/list/developertools)[迁移与运维管理](https://www.aliyun.com/product/list/operation-mainenance)[专有云](https://apsara-stack.aliyun.com/)
+
+#### 精选产品
+
+### [解决方案](https://www.aliyun.com/solution/tech-solution/)
+
+精选解决方案[AI](https://www.aliyun.com/solution/tech-solution/ai)互联网应用开发 大数据 现代化应用 安全 网络 可观测 上云与迁云[企业出海](https://www.aliyun.com/goglobal)政企业务
+
+#### 精选解决方案
+
+### [权益](https://www.aliyun.com/benefit)
+
+上云优选，普惠好价，为开发者和企业提供多款超值优选上云必备产品；超 140 款免费试用产品；初创企业最高可得 100 万抵扣金。
+
+### [定价](https://www.aliyun.com/price)
+
+提供灵活的计费方式和清晰的计费规则，满足不同的业务场景需求；支持自助估算价格、高效采购；专业的成本管理工具，持续优化云上成本。
+
+### [AI 应用市场](https://market.aliyun.com/)
+
+汇聚大模型、AI应用与行业解决方案等优质伙伴产品和服务，助力企业加速智能化转型与业务创新。
+
+### [伙伴](https://partner.aliyun.com/management/v2)
+
+坚持伙伴优先，为伙伴提供产品、销售和服务的商业合作模式；与伙伴紧密合作，共同为客户提供更完备的产品、更完善的服务。
+
+### [服务](https://www.aliyun.com/service)
+
+提供多样化的支持计划和专家服务，满足上云咨询、迁移上云、云上运维等场景的全链路服务需求。
+
+### [了解阿里云](https://www.aliyun.com/about)
+
+作为全球领先的全栈人工智能服务商，阿里云坚持让计算成为公共服务，助力全球客户加速价值创新。
+
+### 联系我们
+
+4008013260[售前咨询](https://smartservice.console.aliyun.com/pre-sale/chat?entrance=201&referrer=https%3A%2F%2Fhelp.aliyun.com%2Fzh%2Fqwenwork%2Fpersonal-benefits)[售后在线](https://smartservice.console.aliyun.com/service/robot-chat?entrance=201&referrer=https%3A%2F%2Fhelp.aliyun.com%2Fzh%2Fqwenwork%2Fpersonal-benefits)
+### 其他服务
+
+[我要建议](https://www.aliyun.com/connect/home)[我要投诉](https://www.aliyun.com/complaint)
+

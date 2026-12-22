@@ -1,4 +1,4 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-21T22:58:51.823Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-22T21:26:04.539Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
@@ -109,63 +109,63 @@ Markdown Content:
 
 ## 大模型
 
-### [文心大模型](https://cloud.baidu.com/product/model.html)
+### 文本生成
 
-*   #### [ERNIE-5.5-Flash-Preview 全面优化了编程、智能体、知识工作、深度研究等方面能力](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-abe18d298d70)
-*   #### [ERNIE-Light-DT-1.0 依托文心独创 BSA 稀疏注意力，以反馈式历史压缩降低 KV 存储与计算成本，效果不变，长上下文更经济](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d6cbba06f442)
-*   #### [ERNIE-Wizshot-ME-2.0 文心一镜微表情大模型](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-2d98e36a7cff)
-*   #### [Qianfan-OCR-Parser-Standard 面向企业办公与知识库场景的结构化文档解析服务：支持 PDF、Word、Excel、图片等 18 种主流格式](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-c70711ff91f2)
+*   #### [ERNIE-5.5-Flash-Preview 编程、智能体、深度研究全面升级](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-abe18d298d70)
+*   #### [ERNIE-Light-DT-1.0 长上下文更经济，效果不变](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d6cbba06f442)
+*   #### [DeepSeek-V4.1-Flash 推理更快、吞吐更大的文本模型](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-434c0b2d30e2?_=1797819223921)
+*   #### [GLM-5.4 擅长算法编程与高阶数学推理](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-f0f38501604a)
 
-### 文心大模型
+### 图像与视频生成
 
-*   #### [ERNIE-Wizshot-R1 支持基于文本及图片、音频、视频等多模态参考输入，生成 5–15 秒视听一体化720P视频内容](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-8058b1dfc2fb)
-*   #### [Unlimited-OCR-2 采用 SR-SWA 稀疏参考滑动窗口注意力，以恒定算力显存支撑无限长文档一站式解析，在长文档评测集上表现领先](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d8690d7269c2)
-*   #### [PP-StructureV3 高效文档解析模型，复杂结构和多栏布局文档处理优势显著](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d63da0202bf5)
-*   #### [端到端语音语言大模型 基于Cross-Attention跨模态语音大模型，体验超拟人对话](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-4itwenva8pww)
+*   #### [ERNIE-Wizshot-ME-2.0 文心一镜，生成微表情真人视频](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-2d98e36a7cff)
+*   #### [ERNIE-Wizshot-R1 生成 5–15 秒视听一体化视频内容](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-8058b1dfc2fb)
+*   #### [Kling-4.5-Preview 支持单次最长45秒视频直出](https://cysuo.com/model-market/kling-4.5-preview?region=guangzhou)
+*   #### [MiniMax-H3-Max 强调长上下文理解与镜头连续性](https://cysuo.com/model-market/MiniMax-H3-Max?region=guangzhou)
 
-### 文心大模型
+### 视觉理解和OCR
 
-*   #### [语音合成大模型 音色具备更高的自然度、丰富的情感表达等特点](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-1zmikx0rwt9f)
-*   #### [声音复刻大模型 录制5秒音频，即可极速复刻音色](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-tcskiiqncm41)
-*   #### [智能语音质检 可将坐席人员的通话内容转写为文字，并进行AI自动化质检](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-1a4b4be07f3a)
-*   #### [实时语音识别 将中英文、方言的音频流实时识别为文字，并返回每句话的开始和结束时间](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-ac1e5f44a086)
+*   #### [Unlimited-OCR-2 超长文档一站式解析](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-d8690d7269c2)
+*   #### [Unlimited-SVG 图纸矢量化、设计资产生产、 CAD 图纸绘制](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-091decb0a021)
+*   #### [Step-5 支持文本、图片和视频输入，提供1M tokens上下文](https://cysuo.com/model-market/step-5?region=guangzhou)
+*   #### [Kimi-K3 百万 Token 超长上下文，原生图文视频理解](https://cysuo.com/model-market/kimi-k3?region=guangzhou)
 
-### 其他大模型
+### 智能语音
 
-*   #### [DeepSeek-V4.1-Flash 文本生成模型，能力上限更高、推理速度更快、吞吐更大、可扩展到更大参数模型](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-434c0b2d30e2)
-*   #### [GLM-5.4 文本生成模型， 在算法编程与高阶数学推理上实现大幅跃升，擅长高复杂度推演与精准求解](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-f0f38501604a)
-*   #### [Qwen3.5-397B-A17B 原生视觉语言模型，具备强大的代码生成与智能体能力，对于各类智能体场景具有良好的泛化性](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-bd7dce4f3901)
-*   #### [Qwen-Image 图像生成基础模型，在 复杂文本渲染 和 精确图像编辑 方面取得了显著进展](https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/detail/am-dsaqxfcmuhfu)
+*   #### [语音识别大模型 中英文、方言实时转文字](https://cloud.baidu.com/product/SPEECH/vpr.html)
+*   #### [语音合成大模型 自然、富有情感的语音播报](https://cloud.baidu.com/product/SPEECH/tts.html)
+*   #### [声音复刻大模型 录 5 秒音频即可复刻音色](https://cloud.baidu.com/product/SPEECH/voicecloning.html)
+*   #### [实时交互大模型 超拟人实时语音对话](https://cloud.baidu.com/product/SPEECH/chatbot.html)
 
 ## 其他
 
-### 模型开发
+### [大模型服务](https://cloud.baidu.com/product/qianfan.html)
 
-*   #### [百度千帆·大模型服务及Agent开发平台 以Agent为核心的一站式企业级大模型服务平台](https://cloud.baidu.com/product/qianfan.html)
+*   #### [百度千帆·大模型服务及Agent开发平台 以 Agent 为核心的一站式大模型平台](https://cloud.baidu.com/product/qianfan.html)
+*   #### [Token Plan 个人/企业的大模型订阅套餐](https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html)
 *   #### [词元所 让好模型，创造更多价值](https://cloud.baidu.com/product-s/token_exchange.html)
-*   #### [百度百舸·AI计算平台 大模型训推一体化基础设施，十万卡大规模集群](https://cloud.baidu.com/product/aihc.html)
-*   #### [百度百舸一体机 搭载百舸异构计算平台，提供高效的异构资源管理](https://cloud.baidu.com/product/aihc-private.html)
+*   #### [向量数据库 自研高性能、高性价比向量库](https://cloud.baidu.com/product/vdb.html)
 
-### 模型开发
+### 算力、部署与安全
 
-*   #### [Token Plan 面向个人开发者与AI重度用户推出的大模型订阅服务](https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html)
-*   #### [千帆一体机 搭载千帆大模型工具链平台，内置文心与精选开源…](https://cloud.baidu.com/product/ape.html)
-*   #### [向量数据库 VectorDB 纯自研高性能、高性价比、生态丰富且…](https://cloud.baidu.com/product/vdb.html)
-*   #### [AI安全护栏 多模态大模型的安全围栏，助力企业内容合规](https://cloud.baidu.com/product/AIGCSEC/platform.html)
+*   #### [百度百舸·AI计算平台 大模型训推一体化基础设施](https://cloud.baidu.com/product/aihc.html)
+*   #### [百度百舸一体机 搭载百舸平台，高效管理异构算力](https://cloud.baidu.com/product/aihc-private.html)
+*   #### [千帆一体机 内置文心与精选开源模型](https://cloud.baidu.com/product/ape.html)
+*   #### [AI安全护栏 大模型安全围栏，助力内容合规](https://cloud.baidu.com/product/AIGCSEC/platform.html)
 
 ### 智能体
 
-*   #### [百度搭子·企业版 增强团队战力，沉淀组织资产，越用越强的企业 AI…](https://cloud.baidu.com/product/dumate.html)
-*   #### [Hogee数字员工 一键启用全链路营销Agent，助力高价值决策与业…](https://cloud.baidu.com/product/hogee.html)
+*   #### [百度搭子·企业版 沉淀组织资产，越用越强的企业 AI](https://cloud.baidu.com/product/dumate.html)
+*   #### [Hogee数字员工 一键启用全链路营销 Agent](https://cloud.baidu.com/product/hogee.html)
 *   #### [秒哒 无代码应用搭建平台](https://www.miaoda.cn/)
-*   #### [百度一见 云边协同、自主进化的视觉智能体平台](https://cloud.baidu.com/product-s/yijian_home)
+*   #### [百度一见 云边协同的视觉智能体平台](https://cloud.baidu.com/product-s/yijian_home)
 
 ### 智能体
 
-*   #### [伐谋 全球领先的可商用自我演化超级智能体](https://cloud.baidu.com/product/famou.html)
-*   #### [百度胜算·数据智能平台 基于业务本体驱动的数据智能平台，让Agent真正…](https://cloud.baidu.com/product/databuilder)
-*   #### [百度智能云灵医 医疗AI大模型，构建覆盖全场景的医疗AI生态](https://cloud.baidu.com/product/ly-open-platform.html)
-*   #### [百战·数智营销 赋能合作伙伴打造客户全生命周期营销闭环](https://cloud.baidu.com/product/baizhan.html)
+*   #### [伐谋 可商用的自我演化超级智能体](https://cloud.baidu.com/product/famou.html)
+*   #### [百度胜算·数据智能平台 业务本体驱动的数据智能平台](https://cloud.baidu.com/product/databuilder)
+*   #### [百度智能云灵医 医疗 AI 大模型与全场景生态](https://cloud.baidu.com/product/ly-open-platform.html)
+*   #### [百战·数智营销 客户全生命周期营销闭环](https://cloud.baidu.com/product/baizhan.html)
 
 [百度智能云全部产品](https://cloud.baidu.com/products/index.html)
 
@@ -397,12 +397,13 @@ Markdown Content:
 ### [学习认证](https://cloud.baidu.com/edu/edu_home/home)
 
 *   #### [培训认证 学练考认一站式平台](https://cloud.baidu.com/edu/edu_home/certification)
-*   #### [课程学习 全场景课程体系](https://cloud.baidu.com/product/edu.html)
+*   #### [课程学习 全场景课程体系](https://cloud.baidu.com/edu/edu_home/course)
 *   #### [AI智训营 企业数智转型课程](https://cloud.baidu.com/product/edu.html)
 
 ### 解决方案
 
 *   #### [政企服务 企业级 AI 原生转型方案](https://cloud.baidu.com/solution/zhiyi.html)
+*   #### [校企服务 一体化人才培养解决方案](https://cloud.baidu.com/solution/talent_cultivation.html)
 
 ### 联系我们
 
@@ -437,4 +438,21 @@ Markdown Content:
 *   #### [最新资讯 百度智能云业内最新动态](https://cloud.baidu.com/news/news)
 *   #### [公告通知 最新公告通知及时了解](https://cloud.baidu.com/news/notice)
 
-#### [热门AI能力 提供一站式、开箱即用
+#### [热门AI能力 提供一站式、开箱即用的AI服务 查看详情](https://cloud.baidu.com/experience/experience-square)
+
+[文档中心](https://cloud.baidu.com/doc/index.html)[百度搭子](https://cloud.baidu.com/doc/Dumate/index.html)![Image 5](https://bce.bdstatic.com/file-upload-skill/wanjuan/doc-nav/doc-nav-menu.svg)[文档指南](https://cloud.baidu.com/doc/Dumate/s/xmmu7qrvo?tab=guide)
+
+[Token Plan个人版邀新有礼，首购5折秒杀](https://cloud.baidu.com/product-s/qianfan_home/qianfan_invite)
+
+搜索本产品文档关键词
+
+[立即试用](https://cloud.baidu.com/)
+
+百度搭子
+
+[文档指南](https://cloud.baidu.com/doc/Dumate/s/xmmu7qrvo?tab=guide)
+
+## 百度搭子
+
+*   了解百度搭子
+    *   [什么是百度搭子个人版](https://cloud
