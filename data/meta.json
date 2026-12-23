@@ -1,6 +1,20 @@
 {
   "history": [
     {
+      "at": "2026-12-23T21:15:13.986Z",
+      "atBeijing": "2026-12-24 05:15:13",
+      "status": "ok",
+      "ok": 3,
+      "noNumber": 10,
+      "failed": 0,
+      "changes": [
+        {
+          "kind": "snippet",
+          "message": "CNB 云原生构建：官方页面额度说明有变化"
+        }
+      ]
+    },
+    {
       "at": "2026-12-22T21:24:19.838Z",
       "atBeijing": "2026-12-23 05:24:19",
       "status": "ok",
@@ -850,20 +864,11 @@
       "noNumber": 7,
       "failed": 0,
       "changes": []
-    },
-    {
-      "at": "2026-10-23T19:55:22.689Z",
-      "atBeijing": "2026-10-24 03:55:22",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": []
     }
   ],
-  "lastSyncAt": "2026-12-22T21:24:19.838Z",
-  "lastSyncAtBeijing": "2026-12-23 05:26:52",
-  "lastSuccessAt": "2026-12-22T21:24:19.838Z",
+  "lastSyncAt": "2026-12-23T21:15:13.986Z",
+  "lastSyncAtBeijing": "2026-12-24 05:17:33",
+  "lastSuccessAt": "2026-12-23T21:15:13.986Z",
   "status": "ok",
   "counts": {
     "ok": 3,

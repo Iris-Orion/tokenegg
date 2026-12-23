@@ -1,5 +1,5 @@
-<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-22T21:25:03.504Z -->
-Title: 个人版权益
+<!-- https://help.aliyun.com/zh/qwenwork/qw-personal-benefits fetched 2026-12-23T21:15:16.059Z -->
+Title: QwenWork个人版套餐权益-千问办公(QwenWork)-阿里云帮助中心
 
 URL Source: https://help.aliyun.com/zh/qwenwork/qw-personal-benefits
 
@@ -112,52 +112,5 @@ QwenWork 的使用需要绑定一个组织，对于个人版 QwenWork，组织�
 [阿里巴巴集团](https://www.alibabagroup.com/cn/global/home)[淘宝网](https://www.taobao.com/)[千问AI平台](https://www.qianwenai.com/)[千问办公](https://qwenwork.cn/?utm_source=aliyun_web&utm_content=home_bottom)[天猫](https://www.tmall.com/)[全球速卖通](https://www.aliexpress.com/)[阿里巴巴国际交易市场](https://www.alibaba.com/)[1688](https://www.1688.com/)[阿里妈妈](https://www.alimama.com/index.htm)[飞猪](https://www.fliggy.com/)[阿里云计算](https://www.aliyun.com/)[万网](https://wanwang.aliyun.com/)[高德](https://mobile.amap.com/)[UC](https://www.uc.cn/)[友盟](https://www.umeng.com/)[优酷](https://www.youku.com/)[钉钉](https://www.dingtalk.com/)[支付宝](https://www.alipay.com/)[达摩院](https://damo.alibaba.com/)[淘宝海外](https://world.taobao.com/)[阿里云盘](https://www.aliyundrive.com/)
 © 2009-现在 Aliyun.com 版权所有 增值电信业务经营许可证： [浙B2-20080101](http://beian.miit.gov.cn/) 域名注册服务机构许可： [浙D3-20210002](https://domain.miit.gov.cn/%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%9C%8D%E5%8A%A1%E6%9C%BA%E6%9E%84/%E4%BA%92%E8%81%94%E7%BD%91%E5%9F%9F%E5%90%8D/%E9%98%BF%E9%87%8C%E4%BA%91%E8%AE%A1%E7%AE%97%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8)
 
-[![Image 6](https://gw.alicdn.com/tfs/TB1GxwdSXXXXXa.aXXXXXXXXXXX-65-70.gif)](https://zzlz.gsxt.gov.cn/businessCheck/verifKey.do?showType=p&serial=91330106673959654P-SAIC_SHOW_10000091330106673959654P1782269316568&signData=MEUCIQDTH78jfQrqhsr99oZZLEZ9bvrSnyF%20tsaiBM1kAscJ1AIgWUzC8x%20mPem4t8XfwhDOOOIaNULiW8MBaKLkRHa0eWw%3D)[![Image 7: 浙公网安备 33010602009975号](https://img.alicdn.com/tfs/TB1..50QpXXXXX7XpXXXXXXXXXX-40-40.png)浙公网安备 33010602009975号](http://www.beian.gov.cn/portal/registerSystemInfo)[浙B2-20080101-4](https://beian.miit.gov.cn/)
-
-### [大模型](https://www.qianwenai.com/)
-
-一站式为企业和开发者提供大模型能力体系，大模型原生应用以及最佳解决方案，助力云上开发者轻松完成 AI 落地。
-
-### [产品](https://www.aliyun.com/product/list)
-
-精选产品[人工智能与机器学习](https://ai.aliyun.com/)[计算](https://www.aliyun.com/product/list/ecs)[容器](https://www.aliyun.com/product/aliware/containerservice)[存储](https://www.aliyun.com/storage/storage?spm=5176.19720258.J_2686872250.30.3f0e4ff6AwBQKs)[网络与CDN](https://www.aliyun.com/product/network/network)[安全](https://www.aliyun.com/product/list/security)[中间件](https://www.aliyun.com/product/list/aliware)[数据库](https://www.aliyun.com/product/outline/index?spm=5176.19720258.J_2686872250.45.3f0e4ff6AwBQKs)[大数据计算](https://www.aliyun.com/product/bigdata/apsarabigdata)媒体服务[企业服务与云通信](https://www.aliyun.com/product/list/ent-cmc)域名与网站 终端用户计算 Serverless[开发工具](https://www.aliyun.com/product/list/developertools)[迁移与运维管理](https://www.aliyun.com/product/list/operation-mainenance)[专有云](https://apsara-stack.aliyun.com/)
-
-#### 精选产品
-
-### [解决方案](https://www.aliyun.com/solution/tech-solution/)
-
-精选解决方案[AI](https://www.aliyun.com/solution/tech-solution/ai)互联网应用开发 大数据 现代化应用 安全 网络 可观测 上云与迁云[企业出海](https://www.aliyun.com/goglobal)政企业务
-
-#### 精选解决方案
-
-### [权益](https://www.aliyun.com/benefit)
-
-上云优选，普惠好价，为开发者和企业提供多款超值优选上云必备产品；超 140 款免费试用产品；初创企业最高可得 100 万抵扣金。
-
-### [定价](https://www.aliyun.com/price)
-
-提供灵活的计费方式和清晰的计费规则，满足不同的业务场景需求；支持自助估算价格、高效采购；专业的成本管理工具，持续优化云上成本。
-
-### [AI 应用市场](https://market.aliyun.com/)
-
-汇聚大模型、AI应用与行业解决方案等优质伙伴产品和服务，助力企业加速智能化转型与业务创新。
-
-### [伙伴](https://partner.aliyun.com/management/v2)
-
-坚持伙伴优先，为伙伴提供产品、销售和服务的商业合作模式；与伙伴紧密合作，共同为客户提供更完备的产品、更完善的服务。
-
-### [服务](https://www.aliyun.com/service)
-
-提供多样化的支持计划和专家服务，满足上云咨询、迁移上云、云上运维等场景的全链路服务需求。
-
-### [了解阿里云](https://www.aliyun.com/about)
-
-作为全球领先的全栈人工智能服务商，阿里云坚持让计算成为公共服务，助力全球客户加速价值创新。
-
-### 联系我们
-
-4008013260[售前咨询](https://smartservice.console.aliyun.com/pre-sale/chat?entrance=201&referrer=https%3A%2F%2Fhelp.aliyun.com%2Fzh%2Fqwenwork%2Fpersonal-benefits)[售后在线](https://smartservice.console.aliyun.com/service/robot-chat?entrance=201&referrer=https%3A%2F%2Fhelp.aliyun.com%2Fzh%2Fqwenwork%2Fpersonal-benefits)
-### 其他服务
-
-[我要建议](https://www.aliyun.com/connect/home)[我要投诉](https://www.aliyun.com/complaint)
+[![Image 6](https://gw.alicdn.com/tfs/TB1GxwdSXXXXXa.aXXXXXXXXXXX-65-70.gif)](https://zzlz.gsxt.gov.cn/businessCheck/verifKey.do?showType=p&serial=91330106673959654P-SAIC_SHOW_10000091330106673959654P1782269316568&signData=MEUCIQDTH78jfQrqhsr99oZZLEZ9bvrSnyF%20tsaiBM1kAscJ1AIgWUzC8x%20mPem4t8XfwhDOOOIaNULiW8MBaKLkRHa0eWw%3D)[![Image 7: 浙公网安备 33010602009975号](https://img.alicdn.com/tfs/TB1..50QpXXXXX7XpXXXXXXXXXX-40-40.png)浙公网安备 33010602009975号](http://www.beian.gov.cn/portal/registerSystemInfo)
 

@@ -1,4 +1,4 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-22T21:26:04.539Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-23T21:16:20.316Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
@@ -6,6 +6,8 @@ URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
 Final URL: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l?tab=guide
 
 Markdown Content:
+[](https://cloud.baidu.com/doc/Dumate/s/Cmxfpxiol)
+
 [](https://cloud.baidu.com/)
 
 *   [最新活动](https://cloud.baidu.com/campaign/PromotionActivity/index.html?track=navigationA)
@@ -452,7 +454,4 @@ Markdown Content:
 
 [文档指南](https://cloud.baidu.com/doc/Dumate/s/xmmu7qrvo?tab=guide)
 
-## 百度搭子
-
-*   了解百度搭子
-    *   [什么是百度搭子个人版](https://cloud
+##

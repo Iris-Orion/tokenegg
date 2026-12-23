@@ -1,4 +1,4 @@
-<!-- https://docs.cnb.cool/zh/pricing.html fetched 2026-12-22T21:26:50.534Z -->
+<!-- https://docs.cnb.cool/zh/pricing.html fetched 2026-12-23T21:17:31.592Z -->
 Title: 定价 | CNB 文档
 
 URL Source: https://docs.cnb.cool/zh/pricing.html
@@ -97,21 +97,6 @@ Main Navigation
 外观
 
 此页内容
-
-*   [概述](https://docs.cnb.cool/zh/pricing.html#gai-shu)
-    *   [社区版还是企业版？](https://docs.cnb.cool/zh/pricing.html#she-qu-ban-hai-shi-qi-ye-ban)
-
-*   [计费模式](https://docs.cnb.cool/zh/pricing.html#ji-fei-mo-shi)
-    *   [计费规则](https://docs.cnb.cool/zh/pricing.html#ji-fei-gui-ze)
-    *   [存储资源用量统计](https://docs.cnb.cool/zh/pricing.html#cun-chu-zi-yuan-yong-liang-tong-ji)
-    *   [计算资源用量统计](https://docs.cnb.cool/zh/pricing.html#ji-suan-zi-yuan-yong-liang-tong-ji)
-
-*   [AI 资源用量统计](https://docs.cnb.cool/zh/pricing.html#ai-zi-yuan-yong-liang-tong-ji)
-    *   [用量计算规则](https://docs.cnb.cool/zh/pricing.html#yong-liang-ji-suan-gui-ze-1)
-
-*   [免费额度说明](https://docs.cnb.cool/zh/pricing.html#mian-fei-e-du-shuo-ming)
-*   [查看用量](https://docs.cnb.cool/zh/pricing.html#cha-kan-yong-liang)
-*   [非营利组织特权](https://docs.cnb.cool/zh/pricing.html#fei-ying-li-zu-zhi-te-quan)
 
 # 定价
 
