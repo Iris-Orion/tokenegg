@@ -1,4 +1,4 @@
-<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-23T21:16:20.316Z -->
+<!-- https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l fetched 2026-12-24T21:15:58.528Z -->
 Title: 计费说明 - DuMate
 
 URL Source: https://cloud.baidu.com/doc/Dumate/s/nmnevrk0l
@@ -41,7 +41,7 @@ Markdown Content:
 *   [快速构建智能外呼助手](https://cloud.baidu.com/product/keyue_home/keyue_outband_openclaw.html)
 *   [自动化办公与AI Workflow编排](https://cloud.baidu.com/product/opc/fastsd_cpu.html?track=mirror_practice_hermes_left_nav_%E4%BD%8E%E6%88%90%E6%9C%AC%E4%BD%93%E9%AA%8C_CPU_%E7%89%88_AI_%E7%BB%98%E5%9B%BE)
 
-*   [备案](https://cloud.baidu.com/beian/index.html)
+*   [备案](https://cloud.baidu.com/product/beian.html)
 *   [控制台](https://console.bce.baidu.com/)
 
 *   [登录](https://login.bce.baidu.com/?redirect=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l%3Ftab%3Dguide&cloudUrl=https%3A%2F%2Fcloud.baidu.com%2Fdoc%2FDumate%2Fs%2Fnmnevrk0l%3Ftab%3Dguide)
@@ -454,4 +454,4 @@ Markdown Content:
 
 [文档指南](https://cloud.baidu.com/doc/Dumate/s/xmmu7qrvo?tab=guide)
 
-##
+

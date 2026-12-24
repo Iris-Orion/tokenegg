@@ -1,4 +1,4 @@
-<!-- https://docs.coze.cn/coze_pro_credits fetched 2026-12-23T21:15:42.909Z -->
+<!-- https://docs.coze.cn/coze_pro_credits fetched 2026-12-24T21:15:30.746Z -->
 Title: 积分
 
 URL Source: https://docs.coze.cn/coze_pro_credits
@@ -7,8 +7,6 @@ Markdown Content:
 [![Image 1: TRAE 轻量版](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/0b65e655c77e4c2096530cbb7f65c350~tplv-goo7wpa0wc-topic.webp) TRAE 轻量版](https://lite.trae.cn/)
 
 [TRAE 编程轻量版](https://docs.coze.cn/guides_welcome)[教程](https://docs.coze.cn/ppt-plugin)[定价](https://docs.coze.cn/coze_pro_billing_overview)[资源](https://docs.coze.cn/coze_pro_credits)
-
-扣子已正式升级为 TRAE 轻量版，详见[产品公告](https://docs.coze.cn/coze-brand-upgrade-for-personal)。
 
 AI 助手
 
@@ -288,10 +286,4 @@ Helpful Not helpful
 [查看积分到期时间](https://docs.coze.cn/coze_pro_credits#d2fc049e "查看积分到期时间")
 
 [常见问题](https://docs.coze.cn/coze_pro_credits#73076628 "常见问题")
-
-X
-
-100%
-
-![Image 6](https://docs.coze.cn/coze_pro_credits)
 

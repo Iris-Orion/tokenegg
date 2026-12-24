@@ -1,6 +1,24 @@
 {
   "history": [
     {
+      "at": "2026-12-24T21:14:52.306Z",
+      "atBeijing": "2026-12-25 05:14:52",
+      "status": "ok",
+      "ok": 3,
+      "noNumber": 9,
+      "failed": 1,
+      "changes": [
+        {
+          "kind": "failed",
+          "message": "小浣熊：官方页面抓取失败（reader: HTTP 422 / direct: HTTP 403 / direct-browser-ua: HTTP 403 / archive: no archived copy）"
+        },
+        {
+          "kind": "snippet",
+          "message": "CNB 云原生构建：官方页面额度说明有变化"
+        }
+      ]
+    },
+    {
       "at": "2026-12-23T21:15:13.986Z",
       "atBeijing": "2026-12-24 05:15:13",
       "status": "ok",
@@ -855,25 +873,16 @@
       "noNumber": 7,
       "failed": 0,
       "changes": []
-    },
-    {
-      "at": "2026-10-24T18:44:29.781Z",
-      "atBeijing": "2026-10-25 02:44:29",
-      "status": "ok",
-      "ok": 6,
-      "noNumber": 7,
-      "failed": 0,
-      "changes": []
     }
   ],
-  "lastSyncAt": "2026-12-23T21:15:13.986Z",
-  "lastSyncAtBeijing": "2026-12-24 05:17:33",
-  "lastSuccessAt": "2026-12-23T21:15:13.986Z",
+  "lastSyncAt": "2026-12-24T21:14:52.306Z",
+  "lastSyncAtBeijing": "2026-12-25 05:16:26",
+  "lastSuccessAt": "2026-12-24T21:14:52.306Z",
   "status": "ok",
   "counts": {
     "ok": 3,
-    "noNumber": 10,
-    "failed": 0
+    "noNumber": 9,
+    "failed": 1
   },
   "platformCount": 13,
   "error": null
