@@ -1,9 +1,9 @@
-<!-- https://www.workbuddy.cn/pricing/ fetched 2026-12-24T21:15:47.711Z -->
+<!-- https://www.workbuddy.cn/pricing/ fetched 2026-12-25T21:16:40.872Z -->
 Title: WorkBuddy 定价 - AI Agent 办公新范式
 
 URL Source: https://www.workbuddy.cn/pricing/
 
-Published Time: Thu, 24 Dec 2026 07:59:40 GMT
+Published Time: Thu, 24 Dec 2026 07:59:51 GMT
 
 Markdown Content:
 [![Image 1: WorkBuddy](https://assets.workbuddy.cn/web/workbuddy/0b45b0821ea9dbc9b7beedcc0f11df298f0e8389/assets/workbuddy-logo-WhgOvEF7.png)](https://www.workbuddy.cn/)
@@ -56,7 +56,7 @@ Markdown Content:
 
 ![Image 3](https://openplatform-cdn.codebuddy.cn/operation-platform/slot-images/f5c14b34b1135a6a.png)**辞旧迎新，AI 有"新"意**
 
-升级套餐享双重礼，最高加送 800 积分 + 必中盲盒[前往参加](https://workbuddy.cn/act/new-year-promotion-2027?fromSource=gwzcw.25961328.25961328.25961328&utm_medium=cpc&utm_id=gwzcw.25961328.25961328.25961328)
+升级套餐享双重礼，最高加送 800 积分 + 必中盲盒[前往参加](https://www.workbuddy.cn/act/new-year-promotion-2027?fromSource=gwzcw.26048796.26048796.26048796&utm_medium=cpc&utm_id=gwzcw.26048796.26048796.26048796)
 
 个人 企业
 
@@ -74,7 +74,13 @@ Markdown Content:
 
 00/月
 
-免费试用
+免
+
+费
+
+试
+
+用
 
 新年限时双重礼
 
@@ -101,7 +107,13 @@ Markdown Content:
 
 99/月
 
-立即购买
+立
+
+即
+
+购
+
+买
 
 新年限时双重礼
 
@@ -129,7 +141,13 @@ Markdown Content:
 
 199/月
 
-立即购买
+立
+
+即
+
+购
+
+买
 
 新年限时双重礼
 
@@ -157,7 +175,13 @@ Buddy One VIP
 
 ￥ 700/月~~1399/月~~
 
-立即购买
+立
+
+即
+
+购
+
+买
 
 新年限时双重礼
 
